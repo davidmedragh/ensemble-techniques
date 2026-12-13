@@ -1,0 +1,1201 @@
+product_id,product_name,brand,category,price_usd,discount_pct,avg_rating,review_count
+1,New Balance Studio Yoga Mat,New Balance,Sports,45.49,12,4.4,229
+2,Sony Bluetooth Speaker Gen 3,Sony,Electronics,339.95,2,4.0,188
+3,Campbell's Family Size Tea Collection,Campbell's,Grocery,17.49,3,3.9,153
+4,Calvin Klein Core Slim Fit Jeans,Calvin Klein,Fashion,68.95,16,3.9,124
+5,Sony Wireless Earbuds Gen 3,Sony,Electronics,75.95,12,3.9,132
+6,CeraVe Sensitive Skin Hydrating Serum,CeraVe,Beauty,19.95,11,4.0,144
+7,LEGO Ultimate Action Figure,LEGO,Toys,14.95,8,4.5,107
+8,The Midnight Atlas - Illustrated Edition,Penguin Random House,Books,39.95,6,5.0,97
+9,adidas Lite Yoga Mat,adidas,Sports,16.95,8,4.5,190
+10,Canon Mirrorless Camera Gen 3,Canon,Electronics,724.95,13,4.3,114
+11,New Balance All-Terrain Yoga Mat,New Balance,Sports,57.99,7,4.3,610
+12,Apple Wireless Earbuds Pro,Apple,Electronics,101.95,3,3.8,59
+13,KitchenAid Essential Cordless Vacuum,KitchenAid,Home,463.95,5,4.3,237
+14,Fisher-Price Starter Action Figure,Fisher-Price,Toys,55.99,15,4.3,132
+15,Apple Smartwatch Gen 3,Apple,Electronics,306.49,4,4.0,16
+16,CeraVe Sensitive Skin Daily Moisturizer,CeraVe,Beauty,14.95,9,4.2,218
+17,adidas All-Terrain Dumbbell Set,adidas,Sports,192.49,4,3.4,325
+18,adidas Classic Everyday Sneakers,adidas,Fashion,128.49,8,3.7,41
+19,The Bright Echo - Hardcover,Simon & Schuster,Books,21.95,0,4.0,49
+20,Sony Mirrorless Camera Gen 3,Sony,Electronics,1447.49,2,4.3,638
+21,Wilson Performance Training Shoes,Wilson,Sports,54.99,14,4.9,50
+22,Levi's Core Running Jacket,Levi's,Fashion,86.49,11,4.2,55
+23,The Long Trail - Illustrated Edition,Hachette Book Group,Books,37.99,14,3.8,142
+24,The Hidden Trail - Paperback,Macmillan,Books,15.95,4,4.2,332
+25,The Hidden Garden - Collector's Edition,Penguin Random House,Books,33.95,10,4.0,384
+26,Samsung Bluetooth Speaker Pro,Samsung,Electronics,322.49,5,3.5,45
+27,Nike Pro Dumbbell Set,Nike,Sports,173.99,3,4.4,54
+28,Canon Mirrorless Camera SE,Canon,Electronics,708.99,7,3.8,269
+29,e.l.f. Cosmetics Barrier Care Daily Moisturizer,e.l.f. Cosmetics,Beauty,20.49,5,4.2,29
+30,adidas Everyday Running Jacket,adidas,Fashion,98.99,9,4.5,405
+31,IKEA Plus Stainless Cookware Set,IKEA,Home,123.99,1,4.5,261
+32,Fisher-Price Starter Building Set,Fisher-Price,Toys,25.95,6,3.9,427
+33,IKEA Everyday Stainless Cookware Set,IKEA,Home,116.99,7,4.4,759
+34,The Electric Letters - Hardcover,Penguin Random House,Books,22.99,2,2.7,16
+35,Wilson Performance Yoga Mat,Wilson,Sports,72.95,21,4.1,176
+36,Dyson Premium Cordless Vacuum,Dyson,Home,175.95,0,3.4,30
+37,adidas Core Slim Fit Jeans,adidas,Fashion,48.95,18,5.0,138
+38,Canon Mirrorless Camera Gen 3,Canon,Electronics,759.49,5,3.0,60
+39,KitchenAid Plus Bedding Set,KitchenAid,Home,47.49,7,4.0,83
+40,adidas Classic Slim Fit Jeans,adidas,Fashion,85.99,6,4.5,77
+41,Mattel Starter Remote Control Car,Mattel,Toys,112.99,9,4.6,129
+42,PepsiCo Original Coffee Blend,PepsiCo,Grocery,16.99,8,3.8,149
+43,Nike Premium Running Jacket,Nike,Fashion,106.99,9,4.7,111
+44,e.l.f. Cosmetics Clarifying Daily Moisturizer,e.l.f. Cosmetics,Beauty,16.49,13,4.2,43
+45,adidas Performance Dumbbell Set,adidas,Sports,103.49,11,4.1,86
+46,Kellogg's Family Size Snack Variety Pack,Kellogg's,Grocery,22.49,8,3.6,59
+47,Kraft Heinz Low Sugar Coffee Blend,Kraft Heinz,Grocery,9.49,2,4.1,54
+48,Campbell's Low Sugar Snack Variety Pack,Campbell's,Grocery,8.99,15,4.1,40
+49,Apple Tablet Pro,Apple,Electronics,565.49,7,4.2,183
+50,Kellogg's Family Size Protein Powder,Kellogg's,Grocery,37.95,4,3.7,60
+51,Dyson Premium LED Table Lamp,Dyson,Home,28.49,11,3.3,769
+52,Tommy Hilfiger Heritage Crewneck Hoodie,Tommy Hilfiger,Fashion,76.49,19,4.1,292
+53,Nike Lite Training Shoes,Nike,Sports,85.95,2,4.0,137
+54,Canon Mirrorless Camera Plus,Canon,Electronics,1237.99,14,4.2,32
+55,The Midnight Trail - Collector's Edition,Simon & Schuster,Books,44.95,2,4.4,71
+56,New Balance Lite Yoga Mat,New Balance,Sports,72.95,11,4.6,80
+57,Melissa & Doug Starter Action Figure,Melissa & Doug,Toys,25.49,13,3.6,70
+58,KitchenAid Everyday Storage Shelf,KitchenAid,Home,42.99,19,4.2,427
+59,KitchenAid Plus Cordless Vacuum,KitchenAid,Home,388.49,5,4.4,97
+60,The Long Signal - Workbook,Penguin Random House,Books,23.99,5,4.2,51
+61,Apple Wireless Earbuds SE,Apple,Electronics,142.49,7,5.0,98
+62,Neutrogena Clarifying SPF Face Lotion,Neutrogena,Beauty,29.49,9,4.0,23
+63,IKEA Plus Stainless Cookware Set,IKEA,Home,258.99,8,4.3,110
+64,The Electric River - Hardcover,HarperCollins,Books,34.99,3,3.5,183
+65,Campbell's Original Coffee Blend,Campbell's,Grocery,12.99,6,3.8,182
+66,The Last Harbor - Hardcover,HarperCollins,Books,32.99,1,3.5,224
+67,The Silent Garden - Illustrated Edition,HarperCollins,Books,32.99,4,3.5,135
+68,LEGO Jumbo Action Figure,LEGO,Toys,14.95,3,4.4,156
+69,The Ordinary Barrier Care SPF Face Lotion,The Ordinary,Beauty,17.99,6,4.0,317
+70,Canon Mirrorless Camera Pro,Canon,Electronics,561.95,11,4.1,235
+71,Canon Mirrorless Camera Pro,Canon,Electronics,1599.99,10,4.3,480
+72,Campbell's Classic Roast Snack Variety Pack,Campbell's,Grocery,14.99,2,3.7,129
+73,Calvin Klein Everyday Running Jacket,Calvin Klein,Fashion,78.49,10,4.1,178
+74,Kraft Heinz Value Pack Coffee Blend,Kraft Heinz,Grocery,16.95,2,3.5,83
+75,The Hidden Garden - Collector's Edition,Macmillan,Books,43.49,3,4.2,93
+76,Calvin Klein Core Graphic Tee,Calvin Klein,Fashion,24.49,5,4.1,70
+77,Sony Mirrorless Camera Pro,Sony,Electronics,1484.95,9,4.0,47
+78,Tommy Hilfiger Premium Crewneck Hoodie,Tommy Hilfiger,Fashion,57.99,1,4.1,60
+79,Nike Studio Cycling Helmet,Nike,Sports,137.99,10,4.3,60
+80,Sony Mirrorless Camera SE,Sony,Electronics,508.95,13,4.2,126
+81,The Electric Sky - Hardcover,Macmillan,Books,18.95,6,3.9,53
+82,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,199.49,5,4.7,90
+83,The Electric Harbor - Illustrated Edition,Simon & Schuster,Books,20.99,3,3.7,169
+84,IKEA Plus Storage Shelf,IKEA,Home,61.49,1,3.0,71
+85,Mattel Ultimate Building Set,Mattel,Toys,17.95,12,4.1,85
+86,Mattel Jumbo STEM Kit,Mattel,Toys,60.95,2,3.9,26
+87,Nike Pro Cycling Helmet,Nike,Sports,202.49,10,4.1,42
+88,e.l.f. Cosmetics Barrier Care Foaming Cleanser,e.l.f. Cosmetics,Beauty,16.95,11,4.0,278
+89,Kellogg's Family Size Organic Soup Pack,Kellogg's,Grocery,15.99,4,3.5,1020
+90,Hasbro Family Board Game,Hasbro,Toys,63.99,6,3.9,442
+91,LEGO Family Building Set,LEGO,Toys,28.49,9,3.8,68
+92,adidas Premium Slim Fit Jeans,adidas,Fashion,93.49,14,3.9,81
+93,Melissa & Doug Ultimate Remote Control Car,Melissa & Doug,Toys,92.95,13,3.3,164
+94,Neutrogena Sensitive Skin SPF Face Lotion,Neutrogena,Beauty,17.49,12,4.3,231
+95,Sony Mirrorless Camera Ultra,Sony,Electronics,903.95,2,3.9,26
+96,New Balance Performance Training Shoes,New Balance,Sports,65.49,4,4.1,359
+97,Shark Essential Storage Shelf,Shark,Home,239.49,7,4.5,140
+98,CeraVe Sensitive Skin Daily Moisturizer,CeraVe,Beauty,11.95,1,4.2,66
+99,Sony Smartwatch Pro,Sony,Electronics,241.95,7,3.8,315
+100,Cuisinart Everyday Stainless Cookware Set,Cuisinart,Home,128.99,2,4.1,197
+101,Wilson All-Terrain Training Shoes,Wilson,Sports,123.99,10,3.7,636
+102,Calvin Klein Classic Graphic Tee,Calvin Klein,Fashion,28.49,13,4.3,466
+103,Dyson Plus Stainless Cookware Set,Dyson,Home,117.49,4,3.9,64
+104,Apple Tablet Ultra,Apple,Electronics,642.95,14,4.1,43
+105,Campbell's Value Pack Protein Powder,Campbell's,Grocery,25.99,10,4.3,73
+106,Sony Mirrorless Camera Gen 2,Sony,Electronics,1628.49,8,4.8,42
+107,Samsung Wireless Earbuds Gen 2,Samsung,Electronics,129.49,2,3.9,848
+108,Campbell's Low Sugar Coffee Blend,Campbell's,Grocery,9.95,5,4.2,314
+109,Campbell's Value Pack Tea Collection,Campbell's,Grocery,12.99,9,4.0,97
+110,Wilson Studio Dumbbell Set,Wilson,Sports,116.99,3,3.4,129
+111,Samsung Tablet Gen 3,Samsung,Electronics,848.99,9,3.2,214
+112,Shark Everyday Stainless Cookware Set,Shark,Home,111.95,12,4.0,47
+113,Wilson Lite Yoga Mat,Wilson,Sports,25.95,18,5.0,194
+114,Melissa & Doug Starter Action Figure,Melissa & Doug,Toys,10.99,14,3.9,207
+115,General Mills Classic Roast Snack Variety Pack,General Mills,Grocery,9.95,7,3.7,229
+116,Neutrogena Clarifying Night Repair Cream,Neutrogena,Beauty,27.99,6,4.4,14
+117,Shark Premium Stainless Cookware Set,Shark,Home,58.95,7,4.3,97
+118,Hasbro Jumbo Action Figure,Hasbro,Toys,10.95,16,3.8,150
+119,Fisher-Price Family Building Set,Fisher-Price,Toys,74.95,1,2.7,66
+120,The Hidden River - Workbook,Penguin Random House,Books,15.49,4,4.4,482
+121,Calvin Klein Premium Everyday Sneakers,Calvin Klein,Fashion,105.49,13,4.5,300
+122,Wilson Studio Hydration Backpack,Wilson,Sports,101.95,1,3.6,115
+123,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,44.95,14,3.8,63
+124,Shark Plus Stainless Cookware Set,Shark,Home,53.99,1,3.0,62
+125,Neutrogena Barrier Care Daily Moisturizer,Neutrogena,Beauty,20.99,6,3.1,73
+126,Cuisinart Everyday Cordless Vacuum,Cuisinart,Home,345.95,1,3.3,104
+127,Sony Mirrorless Camera Gen 2,Sony,Electronics,1954.99,13,4.9,122
+128,Nike Performance Running Jacket,Nike,Fashion,56.95,5,4.1,154
+129,Apple Tablet Gen 2,Apple,Electronics,463.99,4,5.0,30
+130,Nike Heritage Slim Fit Jeans,Nike,Fashion,56.99,6,4.0,198
+131,Dyson Compact Cordless Vacuum,Dyson,Home,309.49,4,3.6,298
+132,General Mills Family Size Coffee Blend,General Mills,Grocery,9.49,5,4.3,94
+133,The Hidden Letters - Collector's Edition,Macmillan,Books,25.99,7,4.3,35
+134,Calvin Klein Core Slim Fit Jeans,Calvin Klein,Fashion,38.95,13,4.9,743
+135,adidas Studio Yoga Mat,adidas,Sports,60.49,10,4.1,340
+136,The Ordinary Hydrating SPF Face Lotion,The Ordinary,Beauty,25.95,2,3.8,47
+137,Samsung Tablet Ultra,Samsung,Electronics,700.99,10,4.3,197
+138,Cuisinart Plus Stainless Cookware Set,Cuisinart,Home,69.99,8,4.1,296
+139,Campbell's Original Coffee Blend,Campbell's,Grocery,13.95,11,4.3,252
+140,Tommy Hilfiger Premium Graphic Tee,Tommy Hilfiger,Fashion,23.99,5,4.7,74
+141,LEGO Jumbo Building Set,LEGO,Toys,125.49,30,5.0,236
+142,Wilson All-Terrain Yoga Mat,Wilson,Sports,39.95,6,4.4,64
+143,KitchenAid Essential Cordless Vacuum,KitchenAid,Home,426.95,3,4.8,40
+144,Fisher-Price Starter Action Figure,Fisher-Price,Toys,25.99,8,4.1,276
+145,Shark Compact Stainless Cookware Set,Shark,Home,63.49,9,4.0,289
+146,New Balance Pro Training Shoes,New Balance,Sports,76.99,11,4.2,282
+147,The Broken Echo - Hardcover,Hachette Book Group,Books,22.99,4,3.6,147
+148,Cuisinart Compact Bedding Set,Cuisinart,Home,64.95,11,4.1,161
+149,Calvin Klein Everyday Running Jacket,Calvin Klein,Fashion,58.49,14,4.4,110
+150,Melissa & Doug Ultimate Remote Control Car,Melissa & Doug,Toys,36.49,18,3.5,64
+151,La Roche-Posay Hydrating Foaming Cleanser,La Roche-Posay,Beauty,14.99,17,4.0,185
+152,General Mills Original Organic Soup Pack,General Mills,Grocery,13.99,14,3.6,46
+153,Cuisinart Plus Stainless Cookware Set,Cuisinart,Home,122.95,11,4.5,128
+154,Shark Everyday Stainless Cookware Set,Shark,Home,276.95,8,4.0,100
+155,Samsung Tablet Gen 3,Samsung,Electronics,213.99,8,3.7,64
+156,Sony Wireless Earbuds SE,Sony,Electronics,204.49,13,3.3,45
+157,Kraft Heinz Original Organic Soup Pack,Kraft Heinz,Grocery,10.99,7,4.9,23
+158,The Ordinary Hydrating Hydrating Serum,The Ordinary,Beauty,13.95,12,3.9,124
+159,New Balance Lite Cycling Helmet,New Balance,Sports,143.99,5,4.0,134
+160,IKEA Compact Storage Shelf,IKEA,Home,146.95,4,4.2,195
+161,Calvin Klein Heritage Crewneck Hoodie,Calvin Klein,Fashion,41.95,8,3.4,140
+162,IKEA Plus Storage Shelf,IKEA,Home,45.49,3,4.7,192
+163,Apple Tablet Pro,Apple,Electronics,408.95,14,4.3,44
+164,Wilson Lite Dumbbell Set,Wilson,Sports,69.99,15,3.7,51
+165,Neutrogena Barrier Care Hydrating Serum,Neutrogena,Beauty,37.95,3,4.2,70
+166,General Mills Classic Roast Coffee Blend,General Mills,Grocery,9.95,3,4.0,12
+167,Dyson Premium Stainless Cookware Set,Dyson,Home,245.49,12,4.4,52
+168,Hasbro Family STEM Kit,Hasbro,Toys,87.49,27,3.8,249
+169,adidas Everyday Crewneck Hoodie,adidas,Fashion,32.99,10,3.7,330
+170,adidas Studio Yoga Mat,adidas,Sports,63.95,13,3.5,65
+171,KitchenAid Compact Cordless Vacuum,KitchenAid,Home,147.99,3,3.6,44
+172,Canon Mirrorless Camera Plus,Canon,Electronics,524.99,17,3.7,75
+173,Mattel Ultimate Building Set,Mattel,Toys,47.99,5,3.7,47
+174,The Hidden River - Collector's Edition,HarperCollins,Books,33.95,8,3.5,66
+175,Cuisinart Everyday Storage Shelf,Cuisinart,Home,50.49,9,4.5,67
+176,The Broken River - Paperback,Penguin Random House,Books,16.95,3,3.6,1608
+177,KitchenAid Premium Stainless Cookware Set,KitchenAid,Home,184.49,4,4.0,278
+178,adidas Everyday Everyday Sneakers,adidas,Fashion,63.95,28,4.1,63
+179,Under Armour Studio Cycling Helmet,Under Armour,Sports,82.99,7,4.2,84
+180,Campbell's Classic Roast Coffee Blend,Campbell's,Grocery,8.49,3,3.7,130
+181,Nike Core Slim Fit Jeans,Nike,Fashion,49.99,15,3.8,109
+182,New Balance Studio Dumbbell Set,New Balance,Sports,124.99,18,3.3,43
+183,Melissa & Doug Family STEM Kit,Melissa & Doug,Toys,100.95,16,4.6,147
+184,Canon Mirrorless Camera Pro,Canon,Electronics,1131.95,4,4.0,81
+185,Apple Wireless Earbuds Gen 3,Apple,Electronics,131.95,2,3.2,702
+186,CeraVe Sensitive Skin SPF Face Lotion,CeraVe,Beauty,23.49,5,3.9,307
+187,e.l.f. Cosmetics Sensitive Skin Foaming Cleanser,e.l.f. Cosmetics,Beauty,11.95,2,4.2,74
+188,IKEA Everyday LED Table Lamp,IKEA,Home,75.99,10,4.1,46
+189,Wilson Studio Training Shoes,Wilson,Sports,66.49,13,4.0,207
+190,Cuisinart Compact Bedding Set,Cuisinart,Home,68.49,16,4.1,83
+191,Apple Wireless Earbuds Plus,Apple,Electronics,161.95,2,4.2,116
+192,Sony Bluetooth Speaker Pro,Sony,Electronics,82.49,13,4.3,114
+193,The Ordinary Clarifying Night Repair Cream,The Ordinary,Beauty,28.49,10,3.6,107
+194,The Last Signal - Collector's Edition,Hachette Book Group,Books,30.49,5,4.2,154
+195,Under Armour Performance Training Shoes,Under Armour,Sports,64.99,10,3.7,250
+196,Sony Mirrorless Camera Gen 2,Sony,Electronics,2064.95,9,3.5,54
+197,Lenovo Tablet Gen 2,Lenovo,Electronics,334.49,16,4.1,70
+198,Cuisinart Everyday Bedding Set,Cuisinart,Home,133.49,18,4.8,156
+199,Samsung Bluetooth Speaker Plus,Samsung,Electronics,145.95,10,4.9,47
+200,The Bright Sky - Paperback,Simon & Schuster,Books,18.99,2,4.4,83
+201,New Balance Lite Dumbbell Set,New Balance,Sports,54.49,6,3.9,334
+202,The Long Signal - Illustrated Edition,Hachette Book Group,Books,24.95,8,4.4,371
+203,The Ordinary Barrier Care Hydrating Serum,The Ordinary,Beauty,35.99,9,4.3,18
+204,The Long Trail - Hardcover,Hachette Book Group,Books,32.95,4,4.4,59
+205,Dyson Plus Stainless Cookware Set,Dyson,Home,280.99,5,4.4,402
+206,The Ordinary Gentle Night Repair Cream,The Ordinary,Beauty,26.49,2,3.8,68
+207,Tommy Hilfiger Core Graphic Tee,Tommy Hilfiger,Fashion,17.49,4,3.5,118
+208,Melissa & Doug Family Remote Control Car,Melissa & Doug,Toys,34.49,10,3.2,799
+209,Nike Studio Yoga Mat,Nike,Sports,22.99,23,3.9,154
+210,Mattel Jumbo Board Game,Mattel,Toys,69.95,15,4.0,98
+211,Sony Wireless Earbuds Pro,Sony,Electronics,92.99,8,3.8,48
+212,Melissa & Doug Ultimate Building Set,Melissa & Doug,Toys,89.49,8,3.9,52
+213,Canon Mirrorless Camera Ultra,Canon,Electronics,1038.95,16,4.6,83
+214,Nike Lite Cycling Helmet,Nike,Sports,45.99,14,4.0,55
+215,Tommy Hilfiger Classic Slim Fit Jeans,Tommy Hilfiger,Fashion,82.49,8,4.0,369
+216,Wilson All-Terrain Training Shoes,Wilson,Sports,54.95,4,4.3,104
+217,Sony Mirrorless Camera SE,Sony,Electronics,1680.95,7,3.9,117
+218,e.l.f. Cosmetics Sensitive Skin SPF Face Lotion,e.l.f. Cosmetics,Beauty,14.99,10,3.3,68
+219,Levi's Core Everyday Sneakers,Levi's,Fashion,59.99,23,4.0,99
+220,Cuisinart Premium Storage Shelf,Cuisinart,Home,82.99,18,3.8,96
+221,Tommy Hilfiger Classic Slim Fit Jeans,Tommy Hilfiger,Fashion,45.95,2,4.0,102
+222,New Balance Performance Dumbbell Set,New Balance,Sports,55.99,11,4.3,208
+223,Samsung Tablet Gen 3,Samsung,Electronics,757.95,1,4.9,46
+224,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,12.95,5,5.0,83
+225,Sony Wireless Earbuds Gen 3,Sony,Electronics,61.95,9,3.5,535
+226,The Golden Garden - Illustrated Edition,Macmillan,Books,29.49,4,4.7,326
+227,Under Armour Pro Dumbbell Set,Under Armour,Sports,55.95,14,4.6,134
+228,Under Armour Pro Dumbbell Set,Under Armour,Sports,52.49,5,3.9,242
+229,KitchenAid Essential Storage Shelf,KitchenAid,Home,33.49,5,3.8,110
+230,IKEA Compact Bedding Set,IKEA,Home,72.95,10,4.2,59
+231,Nike Heritage Running Jacket,Nike,Fashion,60.99,9,3.9,96
+232,New Balance Studio Cycling Helmet,New Balance,Sports,211.99,12,4.5,68
+233,Shark Compact Bedding Set,Shark,Home,139.95,13,3.8,168
+234,Apple Smartwatch Plus,Apple,Electronics,361.99,11,4.6,470
+235,Kraft Heinz Value Pack Protein Powder,Kraft Heinz,Grocery,27.49,7,3.8,276
+236,Under Armour Studio Cycling Helmet,Under Armour,Sports,220.95,4,5.0,75
+237,Neutrogena Hydrating Hydrating Serum,Neutrogena,Beauty,33.99,4,4.8,135
+238,Samsung Smartwatch SE,Samsung,Electronics,181.49,9,3.4,42
+239,Nike Pro Training Shoes,Nike,Sports,99.49,14,4.9,138
+240,Fisher-Price Ultimate Action Figure,Fisher-Price,Toys,39.49,11,4.3,45
+241,The Last Harbor - Illustrated Edition,Hachette Book Group,Books,44.95,3,3.5,359
+242,IKEA Compact Storage Shelf,IKEA,Home,218.95,12,5.0,258
+243,General Mills Classic Roast Coffee Blend,General Mills,Grocery,15.99,0,4.6,690
+244,Nike Performance Everyday Sneakers,Nike,Fashion,80.49,11,4.0,30
+245,Dyson Everyday Cordless Vacuum,Dyson,Home,582.95,9,3.9,82
+246,Levi's Performance Everyday Sneakers,Levi's,Fashion,59.99,10,4.7,65
+247,IKEA Plus Bedding Set,IKEA,Home,44.95,15,4.5,128
+248,Shark Compact Storage Shelf,Shark,Home,50.49,9,3.0,233
+249,CeraVe Hydrating Hydrating Serum,CeraVe,Beauty,15.95,13,4.0,177
+250,Tommy Hilfiger Classic Running Jacket,Tommy Hilfiger,Fashion,81.95,12,3.4,75
+251,Calvin Klein Everyday Running Jacket,Calvin Klein,Fashion,119.99,4,3.9,11
+252,Campbell's Original Snack Variety Pack,Campbell's,Grocery,11.95,4,3.7,328
+253,The Bright Echo - Illustrated Edition,Simon & Schuster,Books,39.49,4,3.9,162
+254,New Balance Performance Training Shoes,New Balance,Sports,95.99,14,3.8,32
+255,The Electric Sky - Illustrated Edition,Penguin Random House,Books,23.49,7,3.7,131
+256,New Balance All-Terrain Yoga Mat,New Balance,Sports,17.99,4,3.9,183
+257,Nike Core Graphic Tee,Nike,Fashion,27.99,4,4.2,41
+258,General Mills Low Sugar Organic Soup Pack,General Mills,Grocery,18.99,5,4.0,364
+259,Samsung Tablet Gen 3,Samsung,Electronics,170.99,15,4.3,7
+260,Samsung Wireless Earbuds Plus,Samsung,Electronics,67.99,2,4.7,697
+261,Mattel Family STEM Kit,Mattel,Toys,117.99,5,3.2,317
+262,e.l.f. Cosmetics Clarifying SPF Face Lotion,e.l.f. Cosmetics,Beauty,16.49,5,4.5,132
+263,Shark Compact Cordless Vacuum,Shark,Home,358.95,4,3.6,213
+264,LEGO Ultimate Action Figure,LEGO,Toys,14.95,5,3.6,158
+265,Apple Wireless Earbuds Plus,Apple,Electronics,105.95,5,3.1,22
+266,Sony Wireless Earbuds SE,Sony,Electronics,207.49,6,3.3,164
+267,Campbell's Original Protein Powder,Campbell's,Grocery,19.49,16,4.2,174
+268,Hasbro Deluxe Action Figure,Hasbro,Toys,23.49,11,4.2,337
+269,Fisher-Price Jumbo Remote Control Car,Fisher-Price,Toys,106.95,5,4.9,244
+270,The Ordinary Sensitive Skin SPF Face Lotion,The Ordinary,Beauty,13.99,17,3.9,161
+271,Fisher-Price Starter STEM Kit,Fisher-Price,Toys,22.49,16,3.6,171
+272,New Balance Pro Dumbbell Set,New Balance,Sports,145.99,10,3.7,106
+273,Under Armour Studio Dumbbell Set,Under Armour,Sports,208.49,2,3.8,107
+274,Levi's Everyday Crewneck Hoodie,Levi's,Fashion,55.49,10,3.9,266
+275,Sony Bluetooth Speaker Pro,Sony,Electronics,56.95,2,3.8,97
+276,CeraVe Gentle Foaming Cleanser,CeraVe,Beauty,16.99,3,4.7,97
+277,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,10.95,10,3.8,87
+278,Sony Wireless Earbuds Gen 2,Sony,Electronics,132.95,6,4.1,50
+279,Under Armour Studio Cycling Helmet,Under Armour,Sports,43.49,8,4.3,208
+280,e.l.f. Cosmetics Gentle Foaming Cleanser,e.l.f. Cosmetics,Beauty,16.99,15,4.2,252
+281,Samsung Bluetooth Speaker Plus,Samsung,Electronics,139.49,0,3.7,105
+282,Sony Mirrorless Camera Pro,Sony,Electronics,1690.49,13,4.9,62
+283,Fisher-Price Ultimate Building Set,Fisher-Price,Toys,23.95,3,4.3,165
+284,Nike Performance Yoga Mat,Nike,Sports,51.49,14,4.6,214
+285,Nike Premium Crewneck Hoodie,Nike,Fashion,39.99,10,4.2,657
+286,Apple Tablet SE,Apple,Electronics,367.99,9,4.6,201
+287,KitchenAid Everyday LED Table Lamp,KitchenAid,Home,79.95,11,4.3,108
+288,Sony Wireless Earbuds Plus,Sony,Electronics,259.49,3,4.4,487
+289,Samsung Tablet Pro,Samsung,Electronics,921.99,6,2.9,446
+290,Tommy Hilfiger Performance Running Jacket,Tommy Hilfiger,Fashion,133.95,22,4.4,89
+291,Neutrogena Barrier Care Daily Moisturizer,Neutrogena,Beauty,32.99,8,4.0,92
+292,Under Armour Studio Training Shoes,Under Armour,Sports,51.99,18,4.5,17
+293,Lenovo Tablet SE,Lenovo,Electronics,838.95,14,3.8,150
+294,Levi's Classic Everyday Sneakers,Levi's,Fashion,123.99,18,4.5,80
+295,Lenovo Tablet Gen 2,Lenovo,Electronics,148.99,12,4.4,427
+296,Samsung Tablet Gen 3,Samsung,Electronics,424.95,10,3.9,829
+297,Calvin Klein Premium Everyday Sneakers,Calvin Klein,Fashion,76.99,7,3.8,27
+298,Tommy Hilfiger Everyday Running Jacket,Tommy Hilfiger,Fashion,123.95,8,4.4,77
+299,Dyson Essential LED Table Lamp,Dyson,Home,27.95,19,4.0,59
+300,The Hidden Signal - Workbook,HarperCollins,Books,17.95,2,3.9,335
+301,Nike Premium Running Jacket,Nike,Fashion,66.49,15,4.4,425
+302,General Mills Original Coffee Blend,General Mills,Grocery,21.95,2,3.6,152
+303,Samsung Wireless Earbuds Pro,Samsung,Electronics,63.99,11,4.3,123
+304,The Silent Echo - Hardcover,Macmillan,Books,18.49,7,4.3,21
+305,Kellogg's Family Size Tea Collection,Kellogg's,Grocery,7.99,5,3.7,82
+306,The Ordinary Sensitive Skin SPF Face Lotion,The Ordinary,Beauty,23.49,14,4.1,168
+307,Apple Tablet Plus,Apple,Electronics,174.99,2,4.4,94
+308,Dyson Essential Cordless Vacuum,Dyson,Home,534.95,12,4.7,226
+309,Tommy Hilfiger Classic Graphic Tee,Tommy Hilfiger,Fashion,18.49,2,5.0,30
+310,The Silent Signal - Workbook,Macmillan,Books,28.49,4,4.1,120
+311,Tommy Hilfiger Core Slim Fit Jeans,Tommy Hilfiger,Fashion,65.49,10,3.9,211
+312,Mattel Family Building Set,Mattel,Toys,30.49,11,4.0,24
+313,The Bright Atlas - Workbook,Macmillan,Books,22.95,1,4.0,1016
+314,Under Armour Lite Dumbbell Set,Under Armour,Sports,58.49,7,3.7,84
+315,Samsung Smartwatch Pro,Samsung,Electronics,124.95,7,4.3,247
+316,Mattel Ultimate Remote Control Car,Mattel,Toys,133.99,6,5.0,117
+317,Tommy Hilfiger Core Running Jacket,Tommy Hilfiger,Fashion,78.49,12,3.7,95
+318,The Bright Letters - Paperback,Penguin Random House,Books,15.49,1,3.5,240
+319,Neutrogena Hydrating Daily Moisturizer,Neutrogena,Beauty,33.99,19,5.0,405
+320,Levi's Heritage Running Jacket,Levi's,Fashion,104.99,1,4.1,176
+321,KitchenAid Plus Cordless Vacuum,KitchenAid,Home,314.99,21,3.7,37
+322,IKEA Plus Bedding Set,IKEA,Home,58.95,5,4.1,159
+323,Neutrogena Barrier Care SPF Face Lotion,Neutrogena,Beauty,17.99,13,4.7,253
+324,The Electric Garden - Hardcover,HarperCollins,Books,18.99,6,3.5,208
+325,Canon Mirrorless Camera Pro,Canon,Electronics,1101.49,18,4.1,14
+326,Campbell's Original Protein Powder,Campbell's,Grocery,24.99,4,4.1,264
+327,The Golden Sky - Collector's Edition,Simon & Schuster,Books,31.95,6,3.7,445
+328,Fisher-Price Jumbo Building Set,Fisher-Price,Toys,46.99,4,4.3,174
+329,Kraft Heinz Value Pack Coffee Blend,Kraft Heinz,Grocery,8.49,13,4.2,69
+330,The Hidden Letters - Paperback,Simon & Schuster,Books,12.99,0,4.0,53
+331,Tommy Hilfiger Premium Crewneck Hoodie,Tommy Hilfiger,Fashion,41.99,5,4.7,59
+332,CeraVe Sensitive Skin Night Repair Cream,CeraVe,Beauty,22.49,5,4.5,193
+333,Dyson Compact Stainless Cookware Set,Dyson,Home,308.49,8,3.6,476
+334,IKEA Plus Storage Shelf,IKEA,Home,52.99,7,3.9,85
+335,Melissa & Doug Starter STEM Kit,Melissa & Doug,Toys,48.99,20,4.7,47
+336,Sony Mirrorless Camera Gen 2,Sony,Electronics,1471.49,13,4.7,94
+337,Melissa & Doug Starter Board Game,Melissa & Doug,Toys,25.95,8,2.7,215
+338,Dyson Plus Stainless Cookware Set,Dyson,Home,133.95,6,4.2,143
+339,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,7.49,9,4.0,276
+340,Levi's Core Slim Fit Jeans,Levi's,Fashion,78.49,3,4.2,43
+341,Lenovo Tablet Gen 3,Lenovo,Electronics,235.99,0,5.0,472
+342,PepsiCo Classic Roast Snack Variety Pack,PepsiCo,Grocery,19.95,9,3.9,125
+343,Samsung Bluetooth Speaker SE,Samsung,Electronics,99.95,7,4.5,41
+344,The Hidden Trail - Collector's Edition,HarperCollins,Books,37.95,9,4.9,133
+345,KitchenAid Compact Stainless Cookware Set,KitchenAid,Home,92.49,3,4.1,60
+346,Mattel Family Action Figure,Mattel,Toys,53.95,25,3.3,85
+347,Nike Studio Training Shoes,Nike,Sports,49.99,6,4.6,170
+348,Melissa & Doug Ultimate Board Game,Melissa & Doug,Toys,51.99,11,4.3,108
+349,Sony Bluetooth Speaker Pro,Sony,Electronics,116.99,5,4.0,82
+350,adidas Studio Cycling Helmet,adidas,Sports,115.49,4,4.1,553
+351,Sony Mirrorless Camera Plus,Sony,Electronics,1064.99,5,2.9,117
+352,Sony Bluetooth Speaker Gen 2,Sony,Electronics,91.95,1,4.4,47
+353,Nike Lite Dumbbell Set,Nike,Sports,299.49,7,4.3,155
+354,adidas Premium Graphic Tee,adidas,Fashion,25.49,6,3.5,121
+355,The Long Atlas - Workbook,Simon & Schuster,Books,25.99,7,4.2,201
+356,IKEA Essential LED Table Lamp,IKEA,Home,92.95,12,3.7,69
+357,Nike Everyday Crewneck Hoodie,Nike,Fashion,35.99,15,4.0,60
+358,New Balance Performance Training Shoes,New Balance,Sports,119.49,5,4.6,33
+359,adidas Studio Dumbbell Set,adidas,Sports,59.95,13,4.1,479
+360,The Long Trail - Workbook,Simon & Schuster,Books,21.99,3,4.5,36
+361,Kellogg's Classic Roast Tea Collection,Kellogg's,Grocery,12.49,3,5.0,66
+362,Canon Mirrorless Camera Plus,Canon,Electronics,1668.99,18,3.7,182
+363,General Mills Value Pack Organic Soup Pack,General Mills,Grocery,8.99,3,4.4,674
+364,Sony Smartwatch Gen 3,Sony,Electronics,165.49,6,4.1,288
+365,Dyson Plus Stainless Cookware Set,Dyson,Home,208.49,2,4.2,156
+366,Under Armour Studio Yoga Mat,Under Armour,Sports,15.95,15,3.9,182
+367,e.l.f. Cosmetics Gentle Daily Moisturizer,e.l.f. Cosmetics,Beauty,17.95,8,4.2,300
+368,Kraft Heinz Family Size Tea Collection,Kraft Heinz,Grocery,11.99,12,4.3,114
+369,Sony Smartwatch Gen 2,Sony,Electronics,209.49,8,4.3,164
+370,Calvin Klein Performance Everyday Sneakers,Calvin Klein,Fashion,78.95,5,3.7,110
+371,New Balance All-Terrain Training Shoes,New Balance,Sports,58.95,6,4.3,208
+372,Tommy Hilfiger Classic Everyday Sneakers,Tommy Hilfiger,Fashion,115.49,13,4.3,131
+373,Nike Performance Everyday Sneakers,Nike,Fashion,123.49,6,3.7,90
+374,adidas Classic Slim Fit Jeans,adidas,Fashion,45.49,4,3.7,32
+375,LEGO Jumbo Action Figure,LEGO,Toys,28.95,5,4.5,212
+376,Nike Classic Everyday Sneakers,Nike,Fashion,164.49,1,3.3,274
+377,Samsung Tablet SE,Samsung,Electronics,142.49,12,4.6,72
+378,Apple Smartwatch Pro,Apple,Electronics,371.49,15,4.6,132
+379,Kellogg's Classic Roast Protein Powder,Kellogg's,Grocery,24.49,11,3.8,109
+380,Kraft Heinz Low Sugar Snack Variety Pack,Kraft Heinz,Grocery,23.49,9,4.7,269
+381,Campbell's Classic Roast Snack Variety Pack,Campbell's,Grocery,9.49,7,4.7,31
+382,IKEA Plus LED Table Lamp,IKEA,Home,71.99,15,4.4,74
+383,Apple Smartwatch Plus,Apple,Electronics,124.95,3,4.1,82
+384,Fisher-Price Family Remote Control Car,Fisher-Price,Toys,95.49,3,3.7,38
+385,Nike Core Everyday Sneakers,Nike,Fashion,170.99,9,4.6,284
+386,adidas Everyday Crewneck Hoodie,adidas,Fashion,36.49,7,3.7,202
+387,Campbell's Family Size Protein Powder,Campbell's,Grocery,22.99,10,3.9,79
+388,Nike Heritage Slim Fit Jeans,Nike,Fashion,38.99,4,3.7,28
+389,Cuisinart Compact Cordless Vacuum,Cuisinart,Home,376.95,23,3.6,638
+390,La Roche-Posay Sensitive Skin Daily Moisturizer,La Roche-Posay,Beauty,28.99,2,4.5,123
+391,Tommy Hilfiger Classic Crewneck Hoodie,Tommy Hilfiger,Fashion,67.95,3,4.1,190
+392,PepsiCo Original Protein Powder,PepsiCo,Grocery,36.99,4,4.2,55
+393,adidas Heritage Everyday Sneakers,adidas,Fashion,129.95,16,4.2,114
+394,Sony Bluetooth Speaker Plus,Sony,Electronics,49.95,6,3.2,92
+395,La Roche-Posay Barrier Care Night Repair Cream,La Roche-Posay,Beauty,35.49,13,5.0,118
+396,Apple Smartwatch Ultra,Apple,Electronics,136.95,1,4.9,225
+397,The Last Letters - Workbook,Macmillan,Books,29.99,5,3.6,36
+398,Under Armour All-Terrain Training Shoes,Under Armour,Sports,122.95,10,3.7,199
+399,Samsung Bluetooth Speaker Ultra,Samsung,Electronics,125.99,11,4.3,55
+400,Sony Bluetooth Speaker Ultra,Sony,Electronics,113.95,3,4.7,562
+401,Levi's Classic Slim Fit Jeans,Levi's,Fashion,48.99,11,3.5,120
+402,Shark Compact Bedding Set,Shark,Home,53.99,12,4.5,89
+403,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,11.99,6,4.5,430
+404,Melissa & Doug Jumbo STEM Kit,Melissa & Doug,Toys,78.95,15,3.9,198
+405,Nike Core Graphic Tee,Nike,Fashion,20.95,6,3.8,405
+406,Melissa & Doug Ultimate Building Set,Melissa & Doug,Toys,170.49,4,4.4,138
+407,Fisher-Price Jumbo Remote Control Car,Fisher-Price,Toys,69.95,14,4.8,159
+408,The Bright Trail - Paperback,Hachette Book Group,Books,10.99,5,4.1,341
+409,Hasbro Family Action Figure,Hasbro,Toys,54.99,14,4.7,130
+410,PepsiCo Family Size Tea Collection,PepsiCo,Grocery,24.99,15,3.7,243
+411,Levi's Premium Crewneck Hoodie,Levi's,Fashion,31.95,4,4.2,48
+412,Shark Premium LED Table Lamp,Shark,Home,44.99,15,3.9,527
+413,Kellogg's Family Size Snack Variety Pack,Kellogg's,Grocery,24.99,9,4.8,110
+414,Apple Smartwatch Pro,Apple,Electronics,356.49,6,3.9,339
+415,Nike All-Terrain Hydration Backpack,Nike,Sports,163.95,3,3.8,716
+416,IKEA Plus Storage Shelf,IKEA,Home,29.95,5,3.9,45
+417,Neutrogena Clarifying Hydrating Serum,Neutrogena,Beauty,30.49,6,4.1,190
+418,Kraft Heinz Value Pack Tea Collection,Kraft Heinz,Grocery,10.99,10,4.7,156
+419,Dyson Essential Stainless Cookware Set,Dyson,Home,125.99,11,4.5,337
+420,Samsung Wireless Earbuds Gen 2,Samsung,Electronics,103.99,9,4.0,365
+421,La Roche-Posay Hydrating Daily Moisturizer,La Roche-Posay,Beauty,12.49,8,4.0,90
+422,Campbell's Family Size Organic Soup Pack,Campbell's,Grocery,12.49,3,3.7,145
+423,The Ordinary Barrier Care Hydrating Serum,The Ordinary,Beauty,26.49,11,4.8,380
+424,Kraft Heinz Value Pack Coffee Blend,Kraft Heinz,Grocery,10.99,10,4.2,215
+425,Dyson Premium Bedding Set,Dyson,Home,118.99,0,4.8,26
+426,Campbell's Original Coffee Blend,Campbell's,Grocery,21.49,3,4.3,84
+427,Cuisinart Premium Cordless Vacuum,Cuisinart,Home,375.95,8,4.0,58
+428,Melissa & Doug Deluxe Remote Control Car,Melissa & Doug,Toys,47.49,19,4.6,143
+429,Samsung Smartwatch Pro,Samsung,Electronics,200.49,6,4.5,200
+430,Calvin Klein Heritage Everyday Sneakers,Calvin Klein,Fashion,82.49,7,4.6,19
+431,IKEA Everyday Storage Shelf,IKEA,Home,38.95,23,3.8,54
+432,The Long Garden - Collector's Edition,Hachette Book Group,Books,26.95,4,4.8,28
+433,Wilson All-Terrain Hydration Backpack,Wilson,Sports,111.99,5,3.9,134
+434,KitchenAid Premium LED Table Lamp,KitchenAid,Home,30.95,0,3.9,75
+435,La Roche-Posay Barrier Care Foaming Cleanser,La Roche-Posay,Beauty,21.49,8,3.6,46
+436,Hasbro Family STEM Kit,Hasbro,Toys,116.95,16,4.3,182
+437,Under Armour All-Terrain Cycling Helmet,Under Armour,Sports,80.99,7,4.5,463
+438,Wilson Pro Hydration Backpack,Wilson,Sports,62.95,8,4.3,192
+439,Samsung Smartwatch Gen 2,Samsung,Electronics,315.95,13,3.3,99
+440,Shark Essential Bedding Set,Shark,Home,165.99,25,4.0,550
+441,Dyson Compact LED Table Lamp,Dyson,Home,34.49,12,3.3,27
+442,adidas Heritage Crewneck Hoodie,adidas,Fashion,38.99,4,3.9,94
+443,Kellogg's Classic Roast Organic Soup Pack,Kellogg's,Grocery,8.99,2,3.1,153
+444,Shark Essential Cordless Vacuum,Shark,Home,265.95,14,3.5,143
+445,Apple Smartwatch SE,Apple,Electronics,112.49,12,4.2,75
+446,Dyson Essential Cordless Vacuum,Dyson,Home,233.95,23,4.5,110
+447,Dyson Compact Storage Shelf,Dyson,Home,130.99,15,4.1,56
+448,New Balance Lite Dumbbell Set,New Balance,Sports,79.99,13,3.6,137
+449,Under Armour Performance Hydration Backpack,Under Armour,Sports,67.49,14,3.4,213
+450,Fisher-Price Jumbo Action Figure,Fisher-Price,Toys,12.49,23,4.5,46
+451,Calvin Klein Everyday Graphic Tee,Calvin Klein,Fashion,24.49,11,4.0,1944
+452,LEGO Deluxe STEM Kit,LEGO,Toys,48.49,13,4.4,164
+453,Kraft Heinz Classic Roast Coffee Blend,Kraft Heinz,Grocery,14.49,7,4.6,99
+454,Kellogg's Family Size Protein Powder,Kellogg's,Grocery,23.95,10,3.5,193
+455,Tommy Hilfiger Heritage Everyday Sneakers,Tommy Hilfiger,Fashion,145.99,10,4.5,53
+456,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,48.95,1,3.6,168
+457,Kellogg's Family Size Snack Variety Pack,Kellogg's,Grocery,22.95,2,3.9,198
+458,The Hidden Atlas - Collector's Edition,HarperCollins,Books,42.49,5,3.4,43
+459,Nike Core Crewneck Hoodie,Nike,Fashion,65.95,11,4.7,250
+460,Mattel Family Building Set,Mattel,Toys,98.99,22,3.9,199
+461,Melissa & Doug Jumbo Board Game,Melissa & Doug,Toys,24.49,10,4.7,311
+462,The Midnight Sky - Collector's Edition,Macmillan,Books,33.95,9,4.2,229
+463,IKEA Everyday Storage Shelf,IKEA,Home,196.49,9,3.9,285
+464,Under Armour All-Terrain Training Shoes,Under Armour,Sports,131.95,8,4.4,309
+465,The Last River - Illustrated Edition,Macmillan,Books,27.99,10,3.8,222
+466,KitchenAid Premium Bedding Set,KitchenAid,Home,54.49,13,4.6,263
+467,The Last Sky - Collector's Edition,Hachette Book Group,Books,40.49,3,4.7,23
+468,Cuisinart Essential Storage Shelf,Cuisinart,Home,160.49,4,3.9,41
+469,e.l.f. Cosmetics Hydrating SPF Face Lotion,e.l.f. Cosmetics,Beauty,19.99,4,4.2,103
+470,LEGO Jumbo STEM Kit,LEGO,Toys,32.99,6,4.5,46
+471,Cuisinart Compact Storage Shelf,Cuisinart,Home,53.49,4,4.4,289
+472,Calvin Klein Classic Crewneck Hoodie,Calvin Klein,Fashion,77.49,26,4.1,67
+473,LEGO Family Remote Control Car,LEGO,Toys,40.95,15,4.0,28
+474,The Hidden Letters - Illustrated Edition,Hachette Book Group,Books,20.95,14,4.2,381
+475,The Midnight Harbor - Illustrated Edition,HarperCollins,Books,42.95,6,4.3,28
+476,Dyson Premium LED Table Lamp,Dyson,Home,62.95,8,4.2,62
+477,adidas Lite Hydration Backpack,adidas,Sports,50.49,27,4.0,19
+478,adidas Core Everyday Sneakers,adidas,Fashion,71.95,7,3.7,91
+479,Nike Performance Slim Fit Jeans,Nike,Fashion,37.49,4,3.5,128
+480,The Ordinary Gentle Night Repair Cream,The Ordinary,Beauty,50.49,14,3.9,213
+481,Canon Mirrorless Camera Pro,Canon,Electronics,554.49,6,3.6,208
+482,New Balance All-Terrain Yoga Mat,New Balance,Sports,38.99,6,4.4,173
+483,Levi's Performance Slim Fit Jeans,Levi's,Fashion,47.99,9,4.2,47
+484,Melissa & Doug Family Building Set,Melissa & Doug,Toys,27.99,4,4.0,103
+485,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,15.49,7,3.5,262
+486,Levi's Performance Crewneck Hoodie,Levi's,Fashion,74.95,11,5.0,88
+487,Melissa & Doug Jumbo STEM Kit,Melissa & Doug,Toys,56.49,6,4.2,65
+488,adidas Lite Dumbbell Set,adidas,Sports,50.49,8,4.5,181
+489,Canon Mirrorless Camera Ultra,Canon,Electronics,1110.95,6,4.0,103
+490,Sony Smartwatch Pro,Sony,Electronics,129.95,6,3.9,170
+491,The Golden Letters - Collector's Edition,Simon & Schuster,Books,40.95,3,4.3,243
+492,La Roche-Posay Clarifying Daily Moisturizer,La Roche-Posay,Beauty,33.95,19,4.5,185
+493,adidas All-Terrain Yoga Mat,adidas,Sports,30.99,7,3.5,127
+494,La Roche-Posay Sensitive Skin Night Repair Cream,La Roche-Posay,Beauty,28.99,9,4.5,276
+495,Levi's Premium Graphic Tee,Levi's,Fashion,35.95,15,4.7,146
+496,Sony Wireless Earbuds Ultra,Sony,Electronics,60.99,4,4.1,138
+497,Neutrogena Barrier Care SPF Face Lotion,Neutrogena,Beauty,14.49,8,3.5,164
+498,The Bright Signal - Paperback,Macmillan,Books,13.95,6,3.7,143
+499,Wilson Lite Hydration Backpack,Wilson,Sports,104.95,18,4.0,98
+500,The Ordinary Hydrating Foaming Cleanser,The Ordinary,Beauty,17.95,8,3.6,641
+501,Hasbro Ultimate Remote Control Car,Hasbro,Toys,40.95,18,4.2,109
+502,Shark Everyday Storage Shelf,Shark,Home,50.95,6,4.7,177
+503,Nike Studio Yoga Mat,Nike,Sports,15.95,6,5.0,88
+504,Neutrogena Sensitive Skin Hydrating Serum,Neutrogena,Beauty,13.95,2,4.1,251
+505,CeraVe Barrier Care Night Repair Cream,CeraVe,Beauty,26.95,20,4.7,120
+506,LEGO Ultimate Board Game,LEGO,Toys,16.95,14,4.4,139
+507,General Mills Original Coffee Blend,General Mills,Grocery,17.95,9,4.5,84
+508,KitchenAid Plus Bedding Set,KitchenAid,Home,118.99,10,4.4,529
+509,Dyson Compact LED Table Lamp,Dyson,Home,120.95,9,4.4,27
+510,New Balance All-Terrain Hydration Backpack,New Balance,Sports,54.49,6,5.0,60
+511,CeraVe Clarifying SPF Face Lotion,CeraVe,Beauty,19.99,3,4.1,41
+512,Mattel Starter Action Figure,Mattel,Toys,11.99,5,4.4,469
+513,Nike Premium Slim Fit Jeans,Nike,Fashion,83.49,12,4.3,10
+514,Levi's Performance Running Jacket,Levi's,Fashion,94.99,0,5.0,102
+515,Levi's Heritage Running Jacket,Levi's,Fashion,119.99,6,4.5,157
+516,Cuisinart Everyday Cordless Vacuum,Cuisinart,Home,691.95,4,4.7,158
+517,Melissa & Doug Jumbo Board Game,Melissa & Doug,Toys,61.49,6,4.1,96
+518,Under Armour Pro Training Shoes,Under Armour,Sports,149.95,9,5.0,510
+519,Levi's Everyday Running Jacket,Levi's,Fashion,98.99,10,3.8,175
+520,Tommy Hilfiger Classic Slim Fit Jeans,Tommy Hilfiger,Fashion,72.95,8,4.1,182
+521,KitchenAid Plus Cordless Vacuum,KitchenAid,Home,287.49,7,3.6,80
+522,Wilson All-Terrain Training Shoes,Wilson,Sports,64.99,9,4.0,224
+523,Apple Tablet Pro,Apple,Electronics,315.49,6,3.5,148
+524,Tommy Hilfiger Everyday Everyday Sneakers,Tommy Hilfiger,Fashion,73.49,5,3.4,143
+525,The Long Harbor - Illustrated Edition,Simon & Schuster,Books,31.99,5,3.9,85
+526,Nike Pro Yoga Mat,Nike,Sports,31.49,13,3.6,35
+527,Campbell's Low Sugar Tea Collection,Campbell's,Grocery,18.99,10,3.2,203
+528,Samsung Bluetooth Speaker SE,Samsung,Electronics,81.49,8,5.0,122
+529,IKEA Essential Cordless Vacuum,IKEA,Home,395.95,23,4.8,173
+530,Tommy Hilfiger Core Everyday Sneakers,Tommy Hilfiger,Fashion,151.95,19,3.6,42
+531,General Mills Classic Roast Coffee Blend,General Mills,Grocery,15.99,2,4.7,79
+532,adidas Premium Everyday Sneakers,adidas,Fashion,53.99,17,3.9,266
+533,IKEA Everyday LED Table Lamp,IKEA,Home,69.99,14,3.8,110
+534,Sony Smartwatch Ultra,Sony,Electronics,101.95,6,4.3,31
+535,Samsung Wireless Earbuds Gen 2,Samsung,Electronics,116.99,5,4.2,41
+536,Sony Wireless Earbuds Plus,Sony,Electronics,82.99,7,4.0,227
+537,The Hidden Signal - Illustrated Edition,HarperCollins,Books,36.95,4,3.4,124
+538,adidas Performance Crewneck Hoodie,adidas,Fashion,71.49,17,5.0,100
+539,The Broken Signal - Illustrated Edition,HarperCollins,Books,23.99,1,5.0,35
+540,Fisher-Price Family Board Game,Fisher-Price,Toys,47.49,4,3.3,69
+541,Tommy Hilfiger Classic Running Jacket,Tommy Hilfiger,Fashion,105.49,1,5.0,217
+542,adidas Classic Slim Fit Jeans,adidas,Fashion,40.99,8,3.3,380
+543,Kraft Heinz Original Snack Variety Pack,Kraft Heinz,Grocery,11.95,7,3.9,238
+544,KitchenAid Essential Cordless Vacuum,KitchenAid,Home,163.99,8,4.1,41
+545,Samsung Tablet Gen 2,Samsung,Electronics,137.95,8,3.9,136
+546,IKEA Essential LED Table Lamp,IKEA,Home,91.49,13,4.1,164
+547,Sony Bluetooth Speaker SE,Sony,Electronics,136.49,17,3.9,363
+548,The Last Letters - Hardcover,Hachette Book Group,Books,26.95,2,4.6,50
+549,The Last Harbor - Illustrated Edition,Simon & Schuster,Books,41.95,1,4.7,122
+550,Shark Compact Bedding Set,Shark,Home,40.99,6,4.5,108
+551,Neutrogena Barrier Care Foaming Cleanser,Neutrogena,Beauty,19.49,14,4.5,320
+552,Apple Tablet Gen 3,Apple,Electronics,427.99,14,4.3,323
+553,Dyson Plus Bedding Set,Dyson,Home,59.49,3,3.9,95
+554,Nike Lite Yoga Mat,Nike,Sports,22.95,7,4.5,585
+555,Under Armour Studio Cycling Helmet,Under Armour,Sports,41.99,10,4.0,257
+556,Fisher-Price Jumbo Building Set,Fisher-Price,Toys,81.95,10,4.5,14
+557,Calvin Klein Classic Slim Fit Jeans,Calvin Klein,Fashion,59.95,13,4.7,5
+558,Levi's Classic Slim Fit Jeans,Levi's,Fashion,79.99,23,3.9,72
+559,The Broken Sky - Workbook,Macmillan,Books,18.49,3,3.6,146
+560,Samsung Bluetooth Speaker Ultra,Samsung,Electronics,41.49,7,3.8,46
+561,Levi's Performance Slim Fit Jeans,Levi's,Fashion,38.49,7,3.8,73
+562,PepsiCo Classic Roast Tea Collection,PepsiCo,Grocery,23.49,1,3.9,58
+563,adidas Performance Yoga Mat,adidas,Sports,68.99,2,4.2,197
+564,Samsung Smartwatch Gen 2,Samsung,Electronics,133.95,16,4.1,45
+565,The Long Garden - Paperback,Simon & Schuster,Books,11.99,9,4.6,41
+566,Sony Bluetooth Speaker Plus,Sony,Electronics,116.49,11,4.3,143
+567,IKEA Everyday LED Table Lamp,IKEA,Home,29.49,8,4.4,52
+568,Shark Everyday LED Table Lamp,Shark,Home,36.99,12,5.0,262
+569,Apple Smartwatch Gen 3,Apple,Electronics,375.49,7,4.2,167
+570,Apple Wireless Earbuds Gen 3,Apple,Electronics,273.95,12,5.0,101
+571,The Long Sky - Paperback,Simon & Schuster,Books,11.95,10,4.5,836
+572,Samsung Smartwatch SE,Samsung,Electronics,151.95,6,3.6,258
+573,Tommy Hilfiger Everyday Running Jacket,Tommy Hilfiger,Fashion,80.49,3,3.9,160
+574,adidas Performance Cycling Helmet,adidas,Sports,51.99,18,4.1,22
+575,Calvin Klein Premium Graphic Tee,Calvin Klein,Fashion,21.95,5,4.0,63
+576,LEGO Deluxe Board Game,LEGO,Toys,43.49,10,3.7,144
+577,Wilson Pro Training Shoes,Wilson,Sports,63.95,3,4.6,163
+578,Lenovo Tablet Gen 3,Lenovo,Electronics,351.95,8,4.2,93
+579,Apple Smartwatch SE,Apple,Electronics,100.99,12,4.7,64
+580,e.l.f. Cosmetics Clarifying Foaming Cleanser,e.l.f. Cosmetics,Beauty,23.49,4,3.8,150
+581,Under Armour Pro Dumbbell Set,Under Armour,Sports,125.99,7,3.5,176
+582,Levi's Core Slim Fit Jeans,Levi's,Fashion,45.95,17,3.4,173
+583,Wilson Lite Training Shoes,Wilson,Sports,78.49,4,4.6,87
+584,CeraVe Barrier Care Night Repair Cream,CeraVe,Beauty,34.99,8,4.1,270
+585,Samsung Bluetooth Speaker SE,Samsung,Electronics,193.49,14,4.2,46
+586,Calvin Klein Core Slim Fit Jeans,Calvin Klein,Fashion,55.95,12,3.9,232
+587,Tommy Hilfiger Heritage Graphic Tee,Tommy Hilfiger,Fashion,16.49,17,4.6,156
+588,Sony Mirrorless Camera SE,Sony,Electronics,1981.49,6,3.9,262
+589,adidas Lite Training Shoes,adidas,Sports,114.49,7,4.2,127
+590,La Roche-Posay Sensitive Skin Foaming Cleanser,La Roche-Posay,Beauty,8.95,9,3.7,430
+591,Canon Mirrorless Camera Ultra,Canon,Electronics,649.99,4,5.0,46
+592,The Silent Garden - Workbook,Penguin Random House,Books,21.99,5,4.4,143
+593,Samsung Tablet Plus,Samsung,Electronics,825.99,3,4.5,347
+594,Canon Mirrorless Camera SE,Canon,Electronics,1892.49,2,4.3,68
+595,Neutrogena Hydrating SPF Face Lotion,Neutrogena,Beauty,26.95,4,3.8,121
+596,Levi's Everyday Everyday Sneakers,Levi's,Fashion,102.99,4,4.5,91
+597,Levi's Performance Slim Fit Jeans,Levi's,Fashion,36.95,7,4.3,275
+598,PepsiCo Value Pack Coffee Blend,PepsiCo,Grocery,11.95,3,4.4,78
+599,Nike Classic Crewneck Hoodie,Nike,Fashion,38.49,14,4.6,85
+600,adidas Premium Everyday Sneakers,adidas,Fashion,125.49,5,4.3,327
+601,Neutrogena Gentle Daily Moisturizer,Neutrogena,Beauty,24.99,4,4.5,269
+602,The Long Sky - Collector's Edition,Simon & Schuster,Books,27.49,4,3.8,242
+603,IKEA Essential LED Table Lamp,IKEA,Home,37.49,11,3.7,163
+604,The Long Sky - Hardcover,Hachette Book Group,Books,30.49,3,3.7,244
+605,Dyson Compact Cordless Vacuum,Dyson,Home,131.95,18,4.6,91
+606,The Midnight Trail - Paperback,HarperCollins,Books,18.49,3,5.0,62
+607,Hasbro Deluxe Action Figure,Hasbro,Toys,17.49,2,4.1,55
+608,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,117.49,10,4.5,145
+609,Kraft Heinz Value Pack Snack Variety Pack,Kraft Heinz,Grocery,11.49,7,4.3,267
+610,Kellogg's Value Pack Coffee Blend,Kellogg's,Grocery,13.95,8,4.2,125
+611,adidas Classic Slim Fit Jeans,adidas,Fashion,59.95,1,4.2,460
+612,Samsung Wireless Earbuds SE,Samsung,Electronics,54.95,2,3.9,118
+613,Nike Pro Hydration Backpack,Nike,Sports,54.95,11,4.0,68
+614,LEGO Ultimate Action Figure,LEGO,Toys,10.99,11,3.9,191
+615,Nike Lite Dumbbell Set,Nike,Sports,77.95,17,4.7,92
+616,Wilson Studio Training Shoes,Wilson,Sports,51.95,13,3.8,454
+617,Cuisinart Premium Storage Shelf,Cuisinart,Home,95.99,5,4.1,115
+618,LEGO Family Building Set,LEGO,Toys,15.49,6,4.1,220
+619,Tommy Hilfiger Heritage Slim Fit Jeans,Tommy Hilfiger,Fashion,53.95,6,3.8,294
+620,Wilson Studio Hydration Backpack,Wilson,Sports,49.99,4,4.2,84
+621,e.l.f. Cosmetics Clarifying Foaming Cleanser,e.l.f. Cosmetics,Beauty,10.95,4,4.3,253
+622,The Hidden Sky - Paperback,Penguin Random House,Books,16.49,5,4.2,12
+623,The Hidden Harbor - Paperback,Macmillan,Books,10.99,10,5.0,46
+624,La Roche-Posay Clarifying Night Repair Cream,La Roche-Posay,Beauty,29.95,19,4.4,167
+625,The Last River - Illustrated Edition,Hachette Book Group,Books,37.99,1,3.9,294
+626,Melissa & Doug Family Remote Control Car,Melissa & Doug,Toys,37.99,8,4.0,515
+627,Calvin Klein Heritage Running Jacket,Calvin Klein,Fashion,47.99,15,4.6,31
+628,Sony Mirrorless Camera Pro,Sony,Electronics,1093.95,9,4.0,118
+629,e.l.f. Cosmetics Hydrating SPF Face Lotion,e.l.f. Cosmetics,Beauty,15.99,9,3.8,211
+630,Levi's Premium Slim Fit Jeans,Levi's,Fashion,65.99,7,4.8,45
+631,The Long Atlas - Paperback,Simon & Schuster,Books,18.99,4,3.1,103
+632,KitchenAid Plus Cordless Vacuum,KitchenAid,Home,154.49,14,4.7,20
+633,Wilson Studio Dumbbell Set,Wilson,Sports,43.95,3,3.7,271
+634,Nike Premium Everyday Sneakers,Nike,Fashion,129.49,22,4.8,60
+635,Calvin Klein Classic Slim Fit Jeans,Calvin Klein,Fashion,55.99,13,4.0,114
+636,adidas Pro Training Shoes,adidas,Sports,147.49,6,4.6,740
+637,Cuisinart Essential LED Table Lamp,Cuisinart,Home,114.49,10,3.9,63
+638,Mattel Ultimate Board Game,Mattel,Toys,35.99,13,4.5,94
+639,Calvin Klein Core Graphic Tee,Calvin Klein,Fashion,15.95,22,4.1,99
+640,New Balance Lite Training Shoes,New Balance,Sports,77.95,7,4.0,36
+641,Nike Pro Dumbbell Set,Nike,Sports,68.99,3,4.2,178
+642,Nike All-Terrain Hydration Backpack,Nike,Sports,77.99,9,4.2,165
+643,New Balance Performance Training Shoes,New Balance,Sports,106.99,30,4.2,45
+644,La Roche-Posay Clarifying SPF Face Lotion,La Roche-Posay,Beauty,13.95,12,4.3,180
+645,The Silent Signal - Hardcover,Simon & Schuster,Books,33.49,8,4.2,737
+646,Samsung Wireless Earbuds Gen 3,Samsung,Electronics,70.95,12,4.0,927
+647,The Bright River - Illustrated Edition,HarperCollins,Books,27.95,6,4.2,258
+648,adidas Core Graphic Tee,adidas,Fashion,30.95,6,3.7,174
+649,Calvin Klein Classic Crewneck Hoodie,Calvin Klein,Fashion,31.95,8,4.1,107
+650,Dyson Everyday Stainless Cookware Set,Dyson,Home,241.99,3,4.0,86
+651,IKEA Plus LED Table Lamp,IKEA,Home,84.49,12,4.0,82
+652,Nike Heritage Everyday Sneakers,Nike,Fashion,174.99,8,3.5,182
+653,Calvin Klein Heritage Slim Fit Jeans,Calvin Klein,Fashion,66.95,10,3.9,80
+654,adidas Heritage Running Jacket,adidas,Fashion,62.95,8,3.7,120
+655,Nike Heritage Crewneck Hoodie,Nike,Fashion,37.99,13,4.1,64
+656,Nike Core Crewneck Hoodie,Nike,Fashion,54.49,17,4.6,325
+657,The Silent Echo - Hardcover,Macmillan,Books,19.95,10,3.7,161
+658,Kellogg's Value Pack Coffee Blend,Kellogg's,Grocery,8.49,3,3.5,1213
+659,Samsung Bluetooth Speaker Plus,Samsung,Electronics,52.99,4,4.6,82
+660,La Roche-Posay Barrier Care SPF Face Lotion,La Roche-Posay,Beauty,24.95,4,4.5,113
+661,KitchenAid Compact Storage Shelf,KitchenAid,Home,58.99,14,4.0,603
+662,Hasbro Starter STEM Kit,Hasbro,Toys,21.49,16,5.0,227
+663,PepsiCo Classic Roast Coffee Blend,PepsiCo,Grocery,16.99,8,4.6,55
+664,e.l.f. Cosmetics Clarifying Hydrating Serum,e.l.f. Cosmetics,Beauty,14.95,4,4.3,68
+665,Calvin Klein Performance Crewneck Hoodie,Calvin Klein,Fashion,53.95,15,4.0,39
+666,Cuisinart Compact Bedding Set,Cuisinart,Home,66.49,5,4.2,190
+667,IKEA Plus Storage Shelf,IKEA,Home,234.49,20,3.8,31
+668,Nike Classic Everyday Sneakers,Nike,Fashion,124.95,6,3.7,229
+669,adidas Pro Dumbbell Set,adidas,Sports,219.95,6,3.8,101
+670,Calvin Klein Classic Running Jacket,Calvin Klein,Fashion,116.99,20,4.3,993
+671,adidas Classic Slim Fit Jeans,adidas,Fashion,51.99,15,3.7,118
+672,The Bright Echo - Hardcover,HarperCollins,Books,28.49,3,4.2,141
+673,The Midnight Signal - Illustrated Edition,Macmillan,Books,22.95,4,4.1,179
+674,e.l.f. Cosmetics Hydrating Daily Moisturizer,e.l.f. Cosmetics,Beauty,19.95,9,4.2,70
+675,The Silent Echo - Illustrated Edition,Simon & Schuster,Books,21.99,3,3.7,148
+676,Shark Plus Stainless Cookware Set,Shark,Home,191.49,0,4.6,26
+677,Shark Plus LED Table Lamp,Shark,Home,36.99,1,4.0,50
+678,Levi's Everyday Slim Fit Jeans,Levi's,Fashion,43.95,6,3.4,69
+679,e.l.f. Cosmetics Gentle Night Repair Cream,e.l.f. Cosmetics,Beauty,23.49,8,4.2,665
+680,adidas Heritage Graphic Tee,adidas,Fashion,43.95,5,4.0,15
+681,Under Armour Performance Cycling Helmet,Under Armour,Sports,154.99,5,4.4,518
+682,Hasbro Ultimate Action Figure,Hasbro,Toys,14.49,15,3.7,64
+683,Tommy Hilfiger Heritage Everyday Sneakers,Tommy Hilfiger,Fashion,139.99,5,4.2,146
+684,Neutrogena Gentle Foaming Cleanser,Neutrogena,Beauty,15.95,15,3.7,171
+685,IKEA Plus Cordless Vacuum,IKEA,Home,134.95,23,3.7,178
+686,Shark Plus Storage Shelf,Shark,Home,46.49,13,3.3,79
+687,Melissa & Doug Ultimate STEM Kit,Melissa & Doug,Toys,72.95,4,3.9,94
+688,Levi's Core Running Jacket,Levi's,Fashion,91.49,11,4.6,20
+689,adidas Pro Training Shoes,adidas,Sports,50.99,6,4.1,172
+690,Sony Smartwatch Plus,Sony,Electronics,374.49,2,4.2,198
+691,Mattel Starter Remote Control Car,Mattel,Toys,103.49,13,4.1,133
+692,Shark Plus Storage Shelf,Shark,Home,61.49,11,4.9,272
+693,Calvin Klein Performance Slim Fit Jeans,Calvin Klein,Fashion,47.95,16,3.9,197
+694,Nike Core Running Jacket,Nike,Fashion,46.95,6,4.0,47
+695,Nike Pro Hydration Backpack,Nike,Sports,160.49,2,3.7,173
+696,Sony Mirrorless Camera Gen 3,Sony,Electronics,941.99,2,4.0,26
+697,Apple Tablet Pro,Apple,Electronics,379.99,2,4.3,266
+698,Tommy Hilfiger Heritage Slim Fit Jeans,Tommy Hilfiger,Fashion,43.99,2,3.8,353
+699,Levi's Heritage Running Jacket,Levi's,Fashion,61.99,4,3.4,205
+700,Apple Wireless Earbuds Pro,Apple,Electronics,85.99,4,3.9,14
+701,Nike Premium Running Jacket,Nike,Fashion,53.99,6,4.7,140
+702,PepsiCo Family Size Protein Powder,PepsiCo,Grocery,39.99,1,3.1,263
+703,The Midnight Garden - Paperback,Macmillan,Books,11.99,6,4.1,144
+704,La Roche-Posay Clarifying Foaming Cleanser,La Roche-Posay,Beauty,8.99,17,4.1,88
+705,Samsung Tablet Pro,Samsung,Electronics,140.95,1,4.1,209
+706,Calvin Klein Premium Graphic Tee,Calvin Klein,Fashion,30.95,21,4.5,110
+707,Campbell's Classic Roast Organic Soup Pack,Campbell's,Grocery,20.49,2,3.4,191
+708,Samsung Smartwatch SE,Samsung,Electronics,311.99,14,3.7,246
+709,Dyson Premium Storage Shelf,Dyson,Home,50.95,23,3.9,62
+710,New Balance Lite Cycling Helmet,New Balance,Sports,112.95,10,3.5,574
+711,Nike Performance Slim Fit Jeans,Nike,Fashion,71.95,12,3.6,24
+712,Shark Compact Storage Shelf,Shark,Home,156.95,9,3.6,27
+713,The Ordinary Hydrating SPF Face Lotion,The Ordinary,Beauty,12.95,1,4.4,411
+714,KitchenAid Compact Storage Shelf,KitchenAid,Home,96.49,13,4.1,93
+715,Nike Core Crewneck Hoodie,Nike,Fashion,86.49,9,4.4,482
+716,Campbell's Classic Roast Protein Powder,Campbell's,Grocery,34.99,2,4.2,440
+717,Sony Bluetooth Speaker Plus,Sony,Electronics,223.49,3,4.1,71
+718,Hasbro Starter Building Set,Hasbro,Toys,58.49,8,4.1,832
+719,Calvin Klein Heritage Crewneck Hoodie,Calvin Klein,Fashion,69.99,7,4.2,177
+720,Fisher-Price Deluxe Building Set,Fisher-Price,Toys,82.99,13,4.1,96
+721,Under Armour Lite Yoga Mat,Under Armour,Sports,18.49,15,3.7,107
+722,adidas Performance Training Shoes,adidas,Sports,66.49,5,3.7,74
+723,The Last Atlas - Illustrated Edition,Hachette Book Group,Books,22.49,5,3.6,64
+724,Samsung Wireless Earbuds Ultra,Samsung,Electronics,123.49,1,3.5,850
+725,Nike Studio Yoga Mat,Nike,Sports,84.99,5,3.5,383
+726,LEGO Starter STEM Kit,LEGO,Toys,41.99,9,3.9,29
+727,Levi's Heritage Everyday Sneakers,Levi's,Fashion,70.95,23,5.0,50
+728,Tommy Hilfiger Core Everyday Sneakers,Tommy Hilfiger,Fashion,84.49,8,3.8,101
+729,Campbell's Value Pack Snack Variety Pack,Campbell's,Grocery,10.49,4,4.0,157
+730,Hasbro Family Building Set,Hasbro,Toys,15.95,17,4.6,192
+731,Samsung Smartwatch Gen 2,Samsung,Electronics,286.95,8,4.3,357
+732,The Long Sky - Paperback,Simon & Schuster,Books,15.95,10,4.5,56
+733,Hasbro Family Board Game,Hasbro,Toys,36.49,4,4.7,166
+734,Sony Bluetooth Speaker Pro,Sony,Electronics,144.49,1,3.6,83
+735,Nike Core Running Jacket,Nike,Fashion,52.49,15,3.9,120
+736,Lenovo Tablet SE,Lenovo,Electronics,303.95,2,3.5,752
+737,Dyson Plus LED Table Lamp,Dyson,Home,36.99,17,3.9,51
+738,Calvin Klein Core Running Jacket,Calvin Klein,Fashion,104.95,20,3.5,78
+739,Kellogg's Original Tea Collection,Kellogg's,Grocery,9.99,9,4.3,149
+740,The Electric Atlas - Collector's Edition,Simon & Schuster,Books,35.95,2,3.8,190
+741,The Silent Trail - Hardcover,Simon & Schuster,Books,28.49,3,4.0,26
+742,Samsung Wireless Earbuds Pro,Samsung,Electronics,64.99,7,3.4,149
+743,Neutrogena Clarifying Night Repair Cream,Neutrogena,Beauty,19.49,1,4.7,69
+744,Sony Wireless Earbuds Ultra,Sony,Electronics,50.99,9,3.4,31
+745,Under Armour Performance Training Shoes,Under Armour,Sports,53.99,2,3.7,194
+746,Apple Tablet Ultra,Apple,Electronics,931.49,5,4.3,138
+747,Tommy Hilfiger Heritage Crewneck Hoodie,Tommy Hilfiger,Fashion,35.99,7,4.9,93
+748,Hasbro Ultimate STEM Kit,Hasbro,Toys,22.49,14,4.1,530
+749,KitchenAid Premium Stainless Cookware Set,KitchenAid,Home,234.95,15,5.0,760
+750,Cuisinart Plus Bedding Set,Cuisinart,Home,112.99,0,3.1,163
+751,Sony Bluetooth Speaker Gen 2,Sony,Electronics,253.49,9,3.5,73
+752,General Mills Value Pack Organic Soup Pack,General Mills,Grocery,15.95,4,4.4,17
+753,Dyson Premium Bedding Set,Dyson,Home,73.49,2,4.1,69
+754,adidas Everyday Graphic Tee,adidas,Fashion,43.99,0,4.7,194
+755,PepsiCo Classic Roast Tea Collection,PepsiCo,Grocery,22.49,4,3.4,33
+756,Kellogg's Original Snack Variety Pack,Kellogg's,Grocery,23.49,12,4.0,56
+757,e.l.f. Cosmetics Hydrating SPF Face Lotion,e.l.f. Cosmetics,Beauty,21.95,20,4.3,68
+758,Mattel Starter Board Game,Mattel,Toys,21.49,1,4.3,183
+759,Campbell's Original Protein Powder,Campbell's,Grocery,23.95,4,3.6,78
+760,adidas Core Graphic Tee,adidas,Fashion,29.95,4,3.5,302
+761,The Golden Atlas - Collector's Edition,Hachette Book Group,Books,28.99,5,4.0,439
+762,CeraVe Gentle SPF Face Lotion,CeraVe,Beauty,15.99,9,4.8,23
+763,Hasbro Deluxe STEM Kit,Hasbro,Toys,28.99,3,4.0,385
+764,Levi's Heritage Crewneck Hoodie,Levi's,Fashion,31.99,20,4.0,94
+765,adidas Studio Training Shoes,adidas,Sports,52.95,3,3.9,121
+766,Hasbro Jumbo Board Game,Hasbro,Toys,21.99,11,4.6,36
+767,Calvin Klein Heritage Everyday Sneakers,Calvin Klein,Fashion,110.99,29,3.6,413
+768,The Broken Letters - Hardcover,Macmillan,Books,28.99,7,4.2,102
+769,Tommy Hilfiger Premium Graphic Tee,Tommy Hilfiger,Fashion,15.95,15,4.1,56
+770,Nike Classic Graphic Tee,Nike,Fashion,42.49,7,3.9,233
+771,Campbell's Original Organic Soup Pack,Campbell's,Grocery,19.49,1,4.6,138
+772,Kellogg's Classic Roast Coffee Blend,Kellogg's,Grocery,11.99,1,4.7,87
+773,The Broken Echo - Illustrated Edition,Penguin Random House,Books,34.49,9,3.6,100
+774,Melissa & Doug Family Action Figure,Melissa & Doug,Toys,37.99,7,4.2,49
+775,Calvin Klein Heritage Slim Fit Jeans,Calvin Klein,Fashion,72.49,16,4.2,113
+776,Samsung Smartwatch Gen 2,Samsung,Electronics,288.95,11,3.2,162
+777,LEGO Ultimate STEM Kit,LEGO,Toys,71.49,5,4.3,93
+778,Mattel Deluxe Action Figure,Mattel,Toys,13.99,24,4.5,310
+779,Cuisinart Plus LED Table Lamp,Cuisinart,Home,27.49,7,4.5,438
+780,IKEA Essential Storage Shelf,IKEA,Home,43.99,2,3.9,148
+781,Wilson Studio Training Shoes,Wilson,Sports,89.99,7,4.7,177
+782,adidas Everyday Everyday Sneakers,adidas,Fashion,150.95,9,3.7,73
+783,The Golden Letters - Illustrated Edition,Macmillan,Books,28.49,6,3.9,72
+784,La Roche-Posay Gentle Hydrating Serum,La Roche-Posay,Beauty,29.49,11,4.3,455
+785,Samsung Tablet Gen 2,Samsung,Electronics,848.49,13,3.6,52
+786,CeraVe Clarifying Foaming Cleanser,CeraVe,Beauty,11.49,11,4.3,54
+787,The Broken Letters - Workbook,Hachette Book Group,Books,29.49,7,3.5,104
+788,Kellogg's Original Snack Variety Pack,Kellogg's,Grocery,8.49,3,5.0,429
+789,Sony Mirrorless Camera Plus,Sony,Electronics,1895.49,10,5.0,125
+790,General Mills Value Pack Coffee Blend,General Mills,Grocery,13.99,9,4.1,200
+791,Dyson Everyday Cordless Vacuum,Dyson,Home,747.99,14,4.4,395
+792,Shark Everyday Storage Shelf,Shark,Home,30.99,8,4.6,200
+793,Hasbro Deluxe Action Figure,Hasbro,Toys,25.49,17,4.1,1154
+794,Nike Premium Everyday Sneakers,Nike,Fashion,53.99,13,4.5,115
+795,Cuisinart Premium LED Table Lamp,Cuisinart,Home,96.95,9,3.6,10
+796,adidas Lite Hydration Backpack,adidas,Sports,124.49,10,4.5,150
+797,Neutrogena Clarifying Hydrating Serum,Neutrogena,Beauty,20.95,3,3.7,70
+798,Melissa & Doug Starter Remote Control Car,Melissa & Doug,Toys,50.49,8,4.1,65
+799,Sony Wireless Earbuds SE,Sony,Electronics,52.95,6,3.8,160
+800,e.l.f. Cosmetics Hydrating SPF Face Lotion,e.l.f. Cosmetics,Beauty,12.99,14,4.0,133
+801,IKEA Premium Bedding Set,IKEA,Home,78.95,7,4.0,114
+802,Dyson Essential Cordless Vacuum,Dyson,Home,140.99,13,4.0,97
+803,Under Armour Lite Yoga Mat,Under Armour,Sports,33.99,7,3.4,123
+804,Nike Heritage Graphic Tee,Nike,Fashion,38.95,7,4.0,62
+805,Fisher-Price Jumbo STEM Kit,Fisher-Price,Toys,47.99,20,3.5,283
+806,Levi's Premium Crewneck Hoodie,Levi's,Fashion,45.99,4,3.9,261
+807,Dyson Everyday Bedding Set,Dyson,Home,109.99,1,3.7,62
+808,adidas Studio Dumbbell Set,adidas,Sports,185.99,5,4.5,111
+809,Cuisinart Everyday Storage Shelf,Cuisinart,Home,106.49,18,3.9,94
+810,Sony Bluetooth Speaker Plus,Sony,Electronics,284.95,5,4.1,372
+811,Canon Mirrorless Camera Gen 2,Canon,Electronics,595.49,0,4.2,90
+812,Neutrogena Barrier Care Daily Moisturizer,Neutrogena,Beauty,23.95,3,3.8,60
+813,Apple Smartwatch Plus,Apple,Electronics,289.99,17,4.4,94
+814,General Mills Original Coffee Blend,General Mills,Grocery,8.99,6,4.4,150
+815,Levi's Everyday Slim Fit Jeans,Levi's,Fashion,92.95,3,4.3,264
+816,Sony Mirrorless Camera Plus,Sony,Electronics,526.49,4,3.7,180
+817,Shark Everyday Cordless Vacuum,Shark,Home,145.99,7,4.6,198
+818,Melissa & Doug Deluxe Action Figure,Melissa & Doug,Toys,40.95,8,3.8,85
+819,Calvin Klein Classic Everyday Sneakers,Calvin Klein,Fashion,54.49,9,4.3,28
+820,adidas Core Everyday Sneakers,adidas,Fashion,75.99,23,4.7,150
+821,IKEA Compact Cordless Vacuum,IKEA,Home,236.49,7,4.1,121
+822,Wilson All-Terrain Yoga Mat,Wilson,Sports,88.99,1,4.6,241
+823,Nike Everyday Everyday Sneakers,Nike,Fashion,64.95,9,4.8,406
+824,Mattel Deluxe Building Set,Mattel,Toys,147.49,15,3.9,43
+825,IKEA Compact Bedding Set,IKEA,Home,78.95,13,4.2,31
+826,General Mills Original Tea Collection,General Mills,Grocery,12.49,9,4.4,295
+827,Campbell's Classic Roast Tea Collection,Campbell's,Grocery,10.99,4,4.0,87
+828,The Bright Signal - Paperback,Macmillan,Books,21.95,9,3.2,47
+829,The Silent Echo - Hardcover,Penguin Random House,Books,25.95,8,4.7,144
+830,New Balance All-Terrain Hydration Backpack,New Balance,Sports,35.49,13,4.6,138
+831,The Bright Garden - Illustrated Edition,Hachette Book Group,Books,41.49,3,4.4,46
+832,La Roche-Posay Clarifying Foaming Cleanser,La Roche-Posay,Beauty,16.49,4,4.5,144
+833,Mattel Ultimate Board Game,Mattel,Toys,66.99,12,4.4,383
+834,Samsung Bluetooth Speaker Gen 3,Samsung,Electronics,79.95,4,3.8,113
+835,The Broken Echo - Illustrated Edition,HarperCollins,Books,38.95,5,3.2,87
+836,Sony Bluetooth Speaker Gen 2,Sony,Electronics,57.49,11,4.4,62
+837,adidas Performance Training Shoes,adidas,Sports,110.49,13,3.7,88
+838,KitchenAid Compact Cordless Vacuum,KitchenAid,Home,602.95,7,4.2,385
+839,Canon Mirrorless Camera Gen 2,Canon,Electronics,823.95,2,3.9,90
+840,Dyson Everyday Bedding Set,Dyson,Home,94.95,13,4.0,72
+841,The Golden Trail - Workbook,Macmillan,Books,14.49,2,4.4,142
+842,e.l.f. Cosmetics Clarifying Night Repair Cream,e.l.f. Cosmetics,Beauty,49.99,14,3.9,16
+843,Kellogg's Value Pack Snack Variety Pack,Kellogg's,Grocery,24.49,5,3.5,43
+844,Mattel Starter Board Game,Mattel,Toys,23.99,5,3.4,46
+845,Fisher-Price Ultimate Building Set,Fisher-Price,Toys,45.99,6,4.3,204
+846,PepsiCo Family Size Coffee Blend,PepsiCo,Grocery,11.95,2,3.7,52
+847,Samsung Tablet Gen 3,Samsung,Electronics,335.49,3,3.9,103
+848,Hasbro Ultimate Remote Control Car,Hasbro,Toys,129.95,16,5.0,23
+849,Sony Mirrorless Camera Gen 3,Sony,Electronics,1173.99,13,4.0,144
+850,Calvin Klein Classic Graphic Tee,Calvin Klein,Fashion,44.99,21,3.8,98
+851,Levi's Premium Slim Fit Jeans,Levi's,Fashion,43.99,20,4.0,464
+852,Tommy Hilfiger Core Graphic Tee,Tommy Hilfiger,Fashion,21.99,3,3.5,606
+853,e.l.f. Cosmetics Barrier Care Daily Moisturizer,e.l.f. Cosmetics,Beauty,13.95,15,3.8,106
+854,Shark Premium Stainless Cookware Set,Shark,Home,343.99,8,4.3,78
+855,PepsiCo Family Size Tea Collection,PepsiCo,Grocery,21.49,4,3.5,55
+856,e.l.f. Cosmetics Barrier Care Foaming Cleanser,e.l.f. Cosmetics,Beauty,8.95,3,3.9,298
+857,Kraft Heinz Family Size Tea Collection,Kraft Heinz,Grocery,13.49,8,4.1,93
+858,LEGO Jumbo Building Set,LEGO,Toys,40.99,2,3.8,26
+859,Mattel Ultimate Building Set,Mattel,Toys,26.99,2,4.6,118
+860,The Broken Trail - Collector's Edition,Macmillan,Books,35.95,3,3.2,128
+861,General Mills Value Pack Organic Soup Pack,General Mills,Grocery,14.99,15,4.2,187
+862,Nike Classic Crewneck Hoodie,Nike,Fashion,50.49,10,3.7,846
+863,Sony Smartwatch SE,Sony,Electronics,435.95,2,4.2,126
+864,IKEA Compact Storage Shelf,IKEA,Home,41.95,6,4.3,109
+865,IKEA Everyday Cordless Vacuum,IKEA,Home,325.95,16,4.1,24
+866,Samsung Wireless Earbuds Gen 2,Samsung,Electronics,235.49,3,4.3,118
+867,Sony Mirrorless Camera Pro,Sony,Electronics,1062.95,12,4.1,106
+868,Kellogg's Family Size Snack Variety Pack,Kellogg's,Grocery,17.95,11,3.7,39
+869,La Roche-Posay Sensitive Skin Foaming Cleanser,La Roche-Posay,Beauty,19.99,2,4.2,384
+870,Kraft Heinz Original Tea Collection,Kraft Heinz,Grocery,16.49,11,3.5,973
+871,Tommy Hilfiger Heritage Crewneck Hoodie,Tommy Hilfiger,Fashion,54.95,2,4.2,588
+872,Under Armour All-Terrain Cycling Helmet,Under Armour,Sports,210.95,22,3.5,50
+873,Shark Compact LED Table Lamp,Shark,Home,39.49,15,3.2,202
+874,PepsiCo Value Pack Coffee Blend,PepsiCo,Grocery,10.99,2,4.4,391
+875,Wilson Pro Dumbbell Set,Wilson,Sports,42.99,7,4.6,26
+876,Nike Core Graphic Tee,Nike,Fashion,18.95,9,3.7,63
+877,PepsiCo Original Tea Collection,PepsiCo,Grocery,9.99,8,4.7,213
+878,KitchenAid Essential Storage Shelf,KitchenAid,Home,203.49,1,4.1,559
+879,Kraft Heinz Family Size Organic Soup Pack,Kraft Heinz,Grocery,10.99,2,4.0,106
+880,Calvin Klein Everyday Graphic Tee,Calvin Klein,Fashion,33.95,17,4.8,262
+881,e.l.f. Cosmetics Sensitive Skin Night Repair Cream,e.l.f. Cosmetics,Beauty,21.49,12,4.5,34
+882,Cuisinart Plus Cordless Vacuum,Cuisinart,Home,357.49,24,3.9,376
+883,Wilson Performance Dumbbell Set,Wilson,Sports,171.95,9,3.7,109
+884,The Golden Signal - Workbook,Simon & Schuster,Books,12.99,5,3.5,273
+885,adidas Performance Dumbbell Set,adidas,Sports,122.49,4,4.7,82
+886,adidas Heritage Everyday Sneakers,adidas,Fashion,67.95,12,4.4,224
+887,Samsung Bluetooth Speaker Ultra,Samsung,Electronics,51.49,0,3.7,332
+888,Lenovo Tablet Pro,Lenovo,Electronics,320.95,5,3.4,136
+889,Cuisinart Essential LED Table Lamp,Cuisinart,Home,36.49,2,4.6,75
+890,Cuisinart Everyday Storage Shelf,Cuisinart,Home,252.49,5,4.0,49
+891,Apple Tablet Pro,Apple,Electronics,330.49,15,3.7,307
+892,Sony Bluetooth Speaker Plus,Sony,Electronics,51.99,4,3.8,38
+893,New Balance All-Terrain Dumbbell Set,New Balance,Sports,53.95,13,4.5,307
+894,CeraVe Barrier Care Daily Moisturizer,CeraVe,Beauty,10.95,3,4.7,82
+895,Kraft Heinz Original Coffee Blend,Kraft Heinz,Grocery,20.99,6,4.1,155
+896,Mattel Jumbo Remote Control Car,Mattel,Toys,51.99,5,4.8,97
+897,The Hidden Echo - Paperback,Penguin Random House,Books,21.99,6,4.1,40
+898,The Silent Signal - Hardcover,Hachette Book Group,Books,25.49,6,4.6,313
+899,Sony Bluetooth Speaker Plus,Sony,Electronics,231.95,6,3.7,183
+900,Kellogg's Value Pack Tea Collection,Kellogg's,Grocery,13.95,1,4.0,53
+901,IKEA Plus LED Table Lamp,IKEA,Home,50.95,2,5.0,27
+902,Dyson Essential Bedding Set,Dyson,Home,145.99,1,4.3,363
+903,Fisher-Price Starter Board Game,Fisher-Price,Toys,29.49,15,3.9,734
+904,Mattel Jumbo Action Figure,Mattel,Toys,23.49,8,3.9,59
+905,Samsung Tablet Plus,Samsung,Electronics,445.49,2,4.0,593
+906,Mattel Family Board Game,Mattel,Toys,56.49,21,4.9,257
+907,New Balance Performance Training Shoes,New Balance,Sports,87.49,8,4.6,61
+908,KitchenAid Plus Storage Shelf,KitchenAid,Home,70.99,5,3.8,108
+909,General Mills Classic Roast Protein Powder,General Mills,Grocery,24.99,16,3.5,64
+910,Samsung Wireless Earbuds SE,Samsung,Electronics,159.95,8,4.8,290
+911,LEGO Jumbo Board Game,LEGO,Toys,32.95,2,3.7,126
+912,Melissa & Doug Jumbo Board Game,Melissa & Doug,Toys,22.49,2,4.2,101
+913,Levi's Everyday Slim Fit Jeans,Levi's,Fashion,89.95,14,4.7,38
+914,Fisher-Price Family Remote Control Car,Fisher-Price,Toys,53.95,23,4.3,69
+915,Levi's Premium Everyday Sneakers,Levi's,Fashion,121.49,13,3.8,165
+916,Fisher-Price Ultimate Action Figure,Fisher-Price,Toys,11.99,0,4.3,276
+917,The Silent Echo - Hardcover,HarperCollins,Books,20.95,3,4.2,215
+918,The Golden Atlas - Hardcover,Penguin Random House,Books,20.95,5,3.9,69
+919,PepsiCo Original Protein Powder,PepsiCo,Grocery,37.99,8,3.7,137
+920,adidas Pro Dumbbell Set,adidas,Sports,66.95,8,3.5,236
+921,Cuisinart Plus Stainless Cookware Set,Cuisinart,Home,85.99,12,3.6,108
+922,Sony Mirrorless Camera Gen 2,Sony,Electronics,1443.49,3,4.4,45
+923,New Balance All-Terrain Hydration Backpack,New Balance,Sports,82.49,2,4.2,70
+924,Shark Essential LED Table Lamp,Shark,Home,31.49,7,4.6,81
+925,La Roche-Posay Gentle SPF Face Lotion,La Roche-Posay,Beauty,23.49,11,4.3,100
+926,Canon Mirrorless Camera SE,Canon,Electronics,1822.99,7,3.8,213
+927,Melissa & Doug Deluxe Board Game,Melissa & Doug,Toys,43.49,17,4.3,165
+928,Wilson Studio Dumbbell Set,Wilson,Sports,72.99,7,5.0,118
+929,Mattel Deluxe Building Set,Mattel,Toys,108.49,23,4.1,80
+930,Sony Mirrorless Camera Gen 3,Sony,Electronics,557.95,11,4.2,84
+931,Kellogg's Family Size Coffee Blend,Kellogg's,Grocery,9.95,4,4.6,158
+932,The Electric River - Hardcover,Macmillan,Books,25.99,2,4.2,158
+933,Dyson Plus Stainless Cookware Set,Dyson,Home,103.95,8,4.3,41
+934,Apple Smartwatch Plus,Apple,Electronics,449.49,2,4.1,290
+935,Campbell's Original Protein Powder,Campbell's,Grocery,26.49,6,3.8,173
+936,Campbell's Classic Roast Protein Powder,Campbell's,Grocery,35.99,2,4.0,33
+937,KitchenAid Compact Bedding Set,KitchenAid,Home,106.95,7,3.5,37
+938,Fisher-Price Jumbo Action Figure,Fisher-Price,Toys,10.99,15,5.0,110
+939,General Mills Family Size Protein Powder,General Mills,Grocery,20.95,3,4.0,601
+940,Neutrogena Barrier Care Hydrating Serum,Neutrogena,Beauty,16.95,6,4.1,514
+941,Lenovo Tablet Ultra,Lenovo,Electronics,239.49,5,4.0,197
+942,The Last Harbor - Workbook,Hachette Book Group,Books,21.99,2,4.7,67
+943,Levi's Performance Slim Fit Jeans,Levi's,Fashion,82.49,4,4.6,72
+944,The Bright Atlas - Collector's Edition,Macmillan,Books,39.99,5,4.6,324
+945,La Roche-Posay Gentle Foaming Cleanser,La Roche-Posay,Beauty,8.49,10,4.2,194
+946,Apple Wireless Earbuds Gen 3,Apple,Electronics,49.95,9,4.4,38
+947,IKEA Compact Storage Shelf,IKEA,Home,80.49,16,3.9,289
+948,The Broken Letters - Paperback,Penguin Random House,Books,16.95,6,3.2,95
+949,Neutrogena Hydrating Daily Moisturizer,Neutrogena,Beauty,13.95,6,4.0,131
+950,Lenovo Tablet Plus,Lenovo,Electronics,779.99,3,4.3,163
+951,CeraVe Barrier Care Daily Moisturizer,CeraVe,Beauty,14.95,13,4.0,83
+952,Nike Classic Graphic Tee,Nike,Fashion,22.99,16,4.2,201
+953,Mattel Deluxe Building Set,Mattel,Toys,86.95,16,4.5,201
+954,La Roche-Posay Gentle Hydrating Serum,La Roche-Posay,Beauty,26.95,12,3.9,61
+955,La Roche-Posay Clarifying Night Repair Cream,La Roche-Posay,Beauty,23.99,12,4.1,37
+956,Nike Everyday Everyday Sneakers,Nike,Fashion,71.49,23,4.4,168
+957,Sony Mirrorless Camera Plus,Sony,Electronics,1723.99,4,4.0,110
+958,e.l.f. Cosmetics Clarifying Foaming Cleanser,e.l.f. Cosmetics,Beauty,19.99,13,4.4,74
+959,Samsung Smartwatch Gen 2,Samsung,Electronics,194.95,9,3.8,295
+960,The Last Garden - Paperback,HarperCollins,Books,13.99,10,4.4,894
+961,Calvin Klein Premium Slim Fit Jeans,Calvin Klein,Fashion,66.99,12,3.4,221
+962,Neutrogena Barrier Care Daily Moisturizer,Neutrogena,Beauty,18.95,13,4.1,279
+963,Cuisinart Everyday LED Table Lamp,Cuisinart,Home,104.99,16,4.0,216
+964,LEGO Ultimate Building Set,LEGO,Toys,87.95,10,4.3,47
+965,Levi's Classic Everyday Sneakers,Levi's,Fashion,60.49,1,4.5,8
+966,The Midnight Sky - Paperback,Macmillan,Books,12.49,2,4.6,454
+967,Campbell's Original Protein Powder,Campbell's,Grocery,37.99,11,3.9,96
+968,Calvin Klein Everyday Crewneck Hoodie,Calvin Klein,Fashion,68.49,6,5.0,193
+969,IKEA Everyday Stainless Cookware Set,IKEA,Home,88.95,13,4.8,51
+970,The Bright Signal - Collector's Edition,Macmillan,Books,30.49,16,3.2,111
+971,PepsiCo Low Sugar Protein Powder,PepsiCo,Grocery,31.95,2,5.0,89
+972,CeraVe Hydrating Hydrating Serum,CeraVe,Beauty,35.49,1,3.5,194
+973,Under Armour Lite Hydration Backpack,Under Armour,Sports,63.95,7,3.5,83
+974,The Broken Letters - Collector's Edition,Hachette Book Group,Books,34.49,4,3.0,33
+975,Cuisinart Premium Bedding Set,Cuisinart,Home,45.95,16,3.9,32
+976,Under Armour All-Terrain Yoga Mat,Under Armour,Sports,83.99,4,4.5,157
+977,Sony Mirrorless Camera Gen 2,Sony,Electronics,1612.99,14,3.5,50
+978,Kellogg's Low Sugar Tea Collection,Kellogg's,Grocery,11.95,8,4.1,663
+979,Sony Wireless Earbuds Gen 3,Sony,Electronics,83.99,7,4.2,50
+980,Sony Mirrorless Camera Gen 3,Sony,Electronics,938.95,2,4.1,31
+981,adidas Pro Cycling Helmet,adidas,Sports,60.99,11,4.7,38
+982,adidas Premium Crewneck Hoodie,adidas,Fashion,65.99,14,4.2,66
+983,Samsung Bluetooth Speaker Plus,Samsung,Electronics,135.49,5,4.0,124
+984,Levi's Performance Everyday Sneakers,Levi's,Fashion,142.99,6,3.8,210
+985,adidas Pro Hydration Backpack,adidas,Sports,35.95,5,4.5,41
+986,Samsung Tablet SE,Samsung,Electronics,751.49,1,4.0,60
+987,LEGO Deluxe Remote Control Car,LEGO,Toys,38.95,9,4.1,124
+988,The Last Sky - Collector's Edition,Simon & Schuster,Books,40.49,1,5.0,114
+989,Sony Bluetooth Speaker Gen 3,Sony,Electronics,102.95,16,4.3,523
+990,Under Armour Studio Yoga Mat,Under Armour,Sports,45.99,14,4.1,51
+991,Cuisinart Compact LED Table Lamp,Cuisinart,Home,36.95,9,3.9,179
+992,KitchenAid Everyday Cordless Vacuum,KitchenAid,Home,344.95,8,3.3,43
+993,adidas Heritage Running Jacket,adidas,Fashion,45.49,3,4.5,50
+994,Nike Performance Everyday Sneakers,Nike,Fashion,145.49,3,4.1,144
+995,LEGO Ultimate Remote Control Car,LEGO,Toys,86.49,11,4.3,1297
+996,PepsiCo Value Pack Organic Soup Pack,PepsiCo,Grocery,9.99,2,4.0,185
+997,Apple Wireless Earbuds Ultra,Apple,Electronics,117.95,11,3.8,32
+998,Nike Classic Graphic Tee,Nike,Fashion,15.95,4,3.5,205
+999,Levi's Premium Slim Fit Jeans,Levi's,Fashion,75.49,3,4.4,75
+1000,Calvin Klein Performance Graphic Tee,Calvin Klein,Fashion,15.99,7,4.4,15
+1001,Mattel Deluxe Board Game,Mattel,Toys,37.49,13,3.4,33
+1002,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,229.99,11,4.9,33
+1003,Mattel Deluxe Building Set,Mattel,Toys,15.99,14,4.5,39
+1004,Cuisinart Compact LED Table Lamp,Cuisinart,Home,108.49,4,3.7,173
+1005,Apple Wireless Earbuds Gen 2,Apple,Electronics,105.99,10,3.7,27
+1006,adidas Lite Dumbbell Set,adidas,Sports,49.99,12,3.7,15
+1007,Levi's Core Everyday Sneakers,Levi's,Fashion,55.99,3,3.6,168
+1008,adidas All-Terrain Dumbbell Set,adidas,Sports,96.99,5,4.1,314
+1009,The Hidden Atlas - Workbook,Hachette Book Group,Books,13.95,2,4.0,136
+1010,Levi's Core Graphic Tee,Levi's,Fashion,20.99,6,3.8,116
+1011,Levi's Heritage Running Jacket,Levi's,Fashion,58.95,14,3.7,55
+1012,Sony Smartwatch SE,Sony,Electronics,130.95,15,4.1,35
+1013,General Mills Value Pack Protein Powder,General Mills,Grocery,31.95,9,4.3,795
+1014,Campbell's Low Sugar Organic Soup Pack,Campbell's,Grocery,8.99,1,3.9,11
+1015,Calvin Klein Everyday Everyday Sneakers,Calvin Klein,Fashion,54.49,3,4.3,131
+1016,The Silent Harbor - Workbook,Hachette Book Group,Books,16.99,9,4.3,29
+1017,The Last Harbor - Hardcover,Penguin Random House,Books,18.99,9,4.5,137
+1018,Melissa & Doug Starter Remote Control Car,Melissa & Doug,Toys,96.95,18,4.6,11
+1019,adidas Classic Everyday Sneakers,adidas,Fashion,72.49,11,4.5,142
+1020,Kraft Heinz Original Tea Collection,Kraft Heinz,Grocery,13.95,9,3.5,134
+1021,LEGO Jumbo Remote Control Car,LEGO,Toys,49.49,14,4.4,23
+1022,New Balance Performance Cycling Helmet,New Balance,Sports,178.95,13,4.2,323
+1023,adidas Everyday Graphic Tee,adidas,Fashion,25.49,4,3.6,177
+1024,CeraVe Sensitive Skin Night Repair Cream,CeraVe,Beauty,25.49,17,4.6,413
+1025,Shark Essential LED Table Lamp,Shark,Home,63.95,1,3.8,374
+1026,Melissa & Doug Jumbo Board Game,Melissa & Doug,Toys,25.49,16,4.5,94
+1027,The Golden Trail - Collector's Edition,Penguin Random House,Books,27.99,3,4.8,311
+1028,Kraft Heinz Original Tea Collection,Kraft Heinz,Grocery,17.49,4,4.5,127
+1029,Canon Mirrorless Camera SE,Canon,Electronics,642.95,4,3.9,36
+1030,Campbell's Classic Roast Organic Soup Pack,Campbell's,Grocery,10.49,2,3.9,88
+1031,Hasbro Family Remote Control Car,Hasbro,Toys,125.99,2,3.9,343
+1032,Tommy Hilfiger Premium Running Jacket,Tommy Hilfiger,Fashion,128.99,3,3.8,267
+1033,La Roche-Posay Clarifying Foaming Cleanser,La Roche-Posay,Beauty,10.95,9,4.1,116
+1034,The Silent Sky - Workbook,Penguin Random House,Books,26.95,14,4.3,206
+1035,New Balance Studio Cycling Helmet,New Balance,Sports,167.95,5,4.5,57
+1036,La Roche-Posay Barrier Care Hydrating Serum,La Roche-Posay,Beauty,20.99,10,4.2,67
+1037,The Last Harbor - Paperback,Macmillan,Books,21.95,14,4.1,147
+1038,Dyson Plus Storage Shelf,Dyson,Home,91.99,3,4.4,47
+1039,Wilson Studio Cycling Helmet,Wilson,Sports,44.99,2,3.8,182
+1040,Kellogg's Classic Roast Organic Soup Pack,Kellogg's,Grocery,11.49,8,3.8,209
+1041,Neutrogena Clarifying Night Repair Cream,Neutrogena,Beauty,42.99,9,3.5,57
+1042,Calvin Klein Everyday Everyday Sneakers,Calvin Klein,Fashion,175.49,28,5.0,163
+1043,New Balance Lite Dumbbell Set,New Balance,Sports,142.99,7,4.6,185
+1044,The Silent Signal - Workbook,Hachette Book Group,Books,19.99,1,4.2,217
+1045,Dyson Compact LED Table Lamp,Dyson,Home,117.49,14,4.3,554
+1046,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,79.95,6,4.7,26
+1047,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,116.95,5,4.1,60
+1048,Mattel Family Remote Control Car,Mattel,Toys,58.95,6,3.9,155
+1049,Under Armour Pro Hydration Backpack,Under Armour,Sports,37.95,10,4.5,359
+1050,Cuisinart Essential Stainless Cookware Set,Cuisinart,Home,73.99,11,4.6,544
+1051,Dyson Compact Stainless Cookware Set,Dyson,Home,72.95,2,4.2,300
+1052,Dyson Plus LED Table Lamp,Dyson,Home,63.95,7,3.9,56
+1053,Tommy Hilfiger Classic Slim Fit Jeans,Tommy Hilfiger,Fashion,38.95,2,4.4,320
+1054,Calvin Klein Everyday Crewneck Hoodie,Calvin Klein,Fashion,63.99,7,4.0,86
+1055,Mattel Jumbo Action Figure,Mattel,Toys,54.95,10,4.0,228
+1056,Hasbro Ultimate Action Figure,Hasbro,Toys,29.95,12,4.2,218
+1057,La Roche-Posay Hydrating Night Repair Cream,La Roche-Posay,Beauty,41.99,11,4.5,344
+1058,Mattel Jumbo Building Set,Mattel,Toys,146.95,5,4.2,140
+1059,Samsung Tablet Pro,Samsung,Electronics,503.49,2,3.9,382
+1060,The Hidden Echo - Workbook,Penguin Random House,Books,18.99,4,3.3,69
+1061,LEGO Starter Building Set,LEGO,Toys,100.99,4,4.1,126
+1062,KitchenAid Everyday Cordless Vacuum,KitchenAid,Home,296.99,10,4.6,141
+1063,Wilson Performance Cycling Helmet,Wilson,Sports,67.99,13,4.5,82
+1064,Dyson Essential Bedding Set,Dyson,Home,35.99,2,3.7,35
+1065,PepsiCo Low Sugar Coffee Blend,PepsiCo,Grocery,20.99,10,3.4,545
+1066,KitchenAid Premium LED Table Lamp,KitchenAid,Home,147.49,12,3.7,83
+1067,New Balance All-Terrain Yoga Mat,New Balance,Sports,22.49,14,4.3,40
+1068,CeraVe Barrier Care Hydrating Serum,CeraVe,Beauty,16.95,11,4.2,329
+1069,Cuisinart Premium LED Table Lamp,Cuisinart,Home,80.49,8,4.5,61
+1070,IKEA Compact Storage Shelf,IKEA,Home,76.99,16,3.9,248
+1071,The Bright Trail - Illustrated Edition,Hachette Book Group,Books,21.99,10,4.4,87
+1072,IKEA Compact Stainless Cookware Set,IKEA,Home,68.49,5,3.7,375
+1073,Cuisinart Compact Storage Shelf,Cuisinart,Home,29.49,11,4.2,110
+1074,Tommy Hilfiger Core Slim Fit Jeans,Tommy Hilfiger,Fashion,59.49,4,3.1,34
+1075,IKEA Plus Cordless Vacuum,IKEA,Home,177.99,12,4.3,142
+1076,Cuisinart Plus Storage Shelf,Cuisinart,Home,153.49,6,3.6,90
+1077,Apple Tablet Ultra,Apple,Electronics,346.95,9,3.8,229
+1078,Cuisinart Everyday Bedding Set,Cuisinart,Home,60.99,1,4.2,60
+1079,Kraft Heinz Classic Roast Organic Soup Pack,Kraft Heinz,Grocery,7.99,3,3.5,80
+1080,Lenovo Tablet SE,Lenovo,Electronics,415.95,3,3.8,206
+1081,Levi's Classic Everyday Sneakers,Levi's,Fashion,95.95,6,4.6,193
+1082,The Hidden Harbor - Collector's Edition,Macmillan,Books,25.49,2,3.6,19
+1083,adidas Classic Everyday Sneakers,adidas,Fashion,116.95,11,4.2,42
+1084,Fisher-Price Family Building Set,Fisher-Price,Toys,75.99,18,4.0,119
+1085,Cuisinart Compact Storage Shelf,Cuisinart,Home,51.99,8,4.5,55
+1086,adidas Everyday Graphic Tee,adidas,Fashion,37.49,9,4.6,45
+1087,Kraft Heinz Family Size Coffee Blend,Kraft Heinz,Grocery,8.99,8,4.0,138
+1088,Canon Mirrorless Camera SE,Canon,Electronics,1567.49,2,3.4,88
+1089,Fisher-Price Jumbo Building Set,Fisher-Price,Toys,36.95,7,3.7,176
+1090,Samsung Bluetooth Speaker Ultra,Samsung,Electronics,54.49,2,4.0,95
+1091,Samsung Smartwatch Gen 2,Samsung,Electronics,173.95,13,3.9,150
+1092,KitchenAid Plus Storage Shelf,KitchenAid,Home,87.99,7,4.7,41
+1093,Shark Essential Stainless Cookware Set,Shark,Home,124.95,5,5.0,97
+1094,The Broken Trail - Workbook,HarperCollins,Books,20.95,3,4.5,139
+1095,Calvin Klein Core Graphic Tee,Calvin Klein,Fashion,32.95,10,3.2,65
+1096,Sony Bluetooth Speaker Pro,Sony,Electronics,245.49,8,3.6,773
+1097,e.l.f. Cosmetics Clarifying Hydrating Serum,e.l.f. Cosmetics,Beauty,32.99,3,4.2,220
+1098,Apple Smartwatch Plus,Apple,Electronics,173.99,9,3.9,132
+1099,e.l.f. Cosmetics Hydrating Daily Moisturizer,e.l.f. Cosmetics,Beauty,14.49,8,4.1,33
+1100,KitchenAid Compact Storage Shelf,KitchenAid,Home,35.49,17,4.3,170
+1101,Apple Smartwatch Gen 2,Apple,Electronics,108.49,10,4.3,167
+1102,The Electric Harbor - Workbook,Hachette Book Group,Books,15.95,3,4.3,64
+1103,Kellogg's Original Organic Soup Pack,Kellogg's,Grocery,16.49,13,3.6,52
+1104,The Ordinary Sensitive Skin Hydrating Serum,The Ordinary,Beauty,18.99,6,3.0,340
+1105,Apple Tablet Gen 3,Apple,Electronics,179.49,8,4.5,421
+1106,KitchenAid Plus LED Table Lamp,KitchenAid,Home,70.49,5,4.4,89
+1107,Under Armour All-Terrain Dumbbell Set,Under Armour,Sports,278.95,5,4.2,43
+1108,Dyson Plus Bedding Set,Dyson,Home,137.49,3,4.0,63
+1109,Levi's Core Crewneck Hoodie,Levi's,Fashion,83.95,14,4.1,101
+1110,New Balance Performance Training Shoes,New Balance,Sports,77.49,20,4.6,143
+1111,adidas Performance Running Jacket,adidas,Fashion,105.49,4,3.6,91
+1112,Calvin Klein Heritage Running Jacket,Calvin Klein,Fashion,79.95,23,4.0,107
+1113,Mattel Starter Remote Control Car,Mattel,Toys,68.95,1,4.6,25
+1114,LEGO Jumbo Action Figure,LEGO,Toys,44.95,17,2.9,83
+1115,Sony Bluetooth Speaker Pro,Sony,Electronics,175.95,5,4.1,75
+1116,Calvin Klein Everyday Crewneck Hoodie,Calvin Klein,Fashion,73.49,18,3.9,22
+1117,Cuisinart Essential Bedding Set,Cuisinart,Home,63.99,9,3.9,186
+1118,KitchenAid Everyday Storage Shelf,KitchenAid,Home,77.95,6,3.9,37
+1119,The Electric River - Illustrated Edition,HarperCollins,Books,42.95,2,5.0,203
+1120,Melissa & Doug Starter Board Game,Melissa & Doug,Toys,69.99,20,3.9,79
+1121,IKEA Everyday Storage Shelf,IKEA,Home,41.99,15,3.5,230
+1122,Sony Bluetooth Speaker Plus,Sony,Electronics,116.49,4,4.4,118
+1123,Neutrogena Sensitive Skin Daily Moisturizer,Neutrogena,Beauty,12.49,11,4.5,28
+1124,The Silent Trail - Collector's Edition,HarperCollins,Books,28.49,6,4.7,153
+1125,IKEA Everyday Stainless Cookware Set,IKEA,Home,205.99,18,4.3,38
+1126,Wilson Performance Training Shoes,Wilson,Sports,93.49,7,5.0,141
+1127,Under Armour Lite Yoga Mat,Under Armour,Sports,70.99,5,3.8,183
+1128,Nike Performance Everyday Sneakers,Nike,Fashion,126.49,6,4.4,287
+1129,LEGO Ultimate Action Figure,LEGO,Toys,25.99,11,3.6,53
+1130,Hasbro Family Building Set,Hasbro,Toys,31.99,15,4.5,123
+1131,Apple Wireless Earbuds Gen 2,Apple,Electronics,238.99,4,5.0,107
+1132,Tommy Hilfiger Premium Graphic Tee,Tommy Hilfiger,Fashion,18.99,9,3.8,59
+1133,adidas Classic Graphic Tee,adidas,Fashion,38.95,18,4.0,62
+1134,Levi's Premium Running Jacket,Levi's,Fashion,76.95,4,4.9,60
+1135,Sony Smartwatch SE,Sony,Electronics,110.49,4,4.3,88
+1136,Neutrogena Sensitive Skin Hydrating Serum,Neutrogena,Beauty,12.95,7,4.1,102
+1137,Mattel Jumbo Board Game,Mattel,Toys,26.95,16,3.6,37
+1138,Samsung Smartwatch Gen 3,Samsung,Electronics,172.95,2,4.8,42
+1139,Canon Mirrorless Camera Plus,Canon,Electronics,627.49,0,5.0,273
+1140,PepsiCo Family Size Tea Collection,PepsiCo,Grocery,16.99,12,3.6,540
+1141,Sony Smartwatch Pro,Sony,Electronics,256.99,7,3.9,62
+1142,Shark Compact Cordless Vacuum,Shark,Home,679.99,7,4.9,171
+1143,Kellogg's Classic Roast Organic Soup Pack,Kellogg's,Grocery,12.49,9,3.9,38
+1144,Samsung Tablet Plus,Samsung,Electronics,727.49,4,4.2,113
+1145,Sony Mirrorless Camera Gen 2,Sony,Electronics,879.49,4,4.3,24
+1146,KitchenAid Plus Bedding Set,KitchenAid,Home,65.49,10,4.1,102
+1147,New Balance All-Terrain Dumbbell Set,New Balance,Sports,43.99,14,4.2,66
+1148,The Electric Letters - Workbook,Simon & Schuster,Books,13.49,2,3.9,140
+1149,Nike Performance Training Shoes,Nike,Sports,162.49,6,4.0,68
+1150,Neutrogena Hydrating SPF Face Lotion,Neutrogena,Beauty,11.95,11,4.0,178
+1151,Kellogg's Family Size Organic Soup Pack,Kellogg's,Grocery,6.49,4,4.1,83
+1152,Samsung Bluetooth Speaker Gen 2,Samsung,Electronics,162.99,6,3.6,174
+1153,Mattel Starter Building Set,Mattel,Toys,34.95,7,4.0,160
+1154,adidas Premium Crewneck Hoodie,adidas,Fashion,55.95,5,3.7,23
+1155,Samsung Tablet Gen 3,Samsung,Electronics,810.49,1,3.9,73
+1156,Campbell's Family Size Tea Collection,Campbell's,Grocery,23.95,4,3.8,155
+1157,Nike Lite Cycling Helmet,Nike,Sports,71.49,8,2.9,127
+1158,Nike Core Graphic Tee,Nike,Fashion,20.99,12,3.8,81
+1159,Under Armour Pro Dumbbell Set,Under Armour,Sports,111.99,9,4.4,173
+1160,Calvin Klein Performance Graphic Tee,Calvin Klein,Fashion,20.95,17,3.1,343
+1161,Cuisinart Premium Bedding Set,Cuisinart,Home,88.49,12,4.3,16
+1162,The Ordinary Gentle Daily Moisturizer,The Ordinary,Beauty,19.95,11,4.3,19
+1163,CeraVe Gentle Hydrating Serum,CeraVe,Beauty,12.95,3,3.9,123
+1164,adidas Everyday Graphic Tee,adidas,Fashion,24.99,4,4.8,795
+1165,adidas All-Terrain Cycling Helmet,adidas,Sports,53.99,11,4.5,420
+1166,The Broken Atlas - Illustrated Edition,Macmillan,Books,35.99,5,5.0,117
+1167,Shark Everyday Bedding Set,Shark,Home,64.95,17,3.9,50
+1168,Sony Wireless Earbuds SE,Sony,Electronics,204.99,5,4.5,42
+1169,Sony Bluetooth Speaker Gen 2,Sony,Electronics,164.49,4,5.0,112
+1170,General Mills Low Sugar Snack Variety Pack,General Mills,Grocery,14.99,6,3.9,70
+1171,Mattel Deluxe STEM Kit,Mattel,Toys,45.49,14,4.4,303
+1172,General Mills Original Coffee Blend,General Mills,Grocery,13.49,5,4.5,138
+1173,Melissa & Doug Starter Building Set,Melissa & Doug,Toys,129.49,12,4.0,228
+1174,Wilson Performance Yoga Mat,Wilson,Sports,17.49,11,3.3,605
+1175,Calvin Klein Heritage Graphic Tee,Calvin Klein,Fashion,36.99,11,5.0,171
+1176,Melissa & Doug Starter Action Figure,Melissa & Doug,Toys,19.99,21,4.4,27
+1177,The Last Trail - Illustrated Edition,Penguin Random House,Books,22.99,20,5.0,140
+1178,Cuisinart Essential Storage Shelf,Cuisinart,Home,56.49,6,4.6,73
+1179,e.l.f. Cosmetics Hydrating Daily Moisturizer,e.l.f. Cosmetics,Beauty,32.49,3,4.5,146
+1180,Samsung Smartwatch Ultra,Samsung,Electronics,156.49,6,3.6,110
+1181,Shark Everyday Stainless Cookware Set,Shark,Home,280.49,3,4.0,78
+1182,Kraft Heinz Classic Roast Coffee Blend,Kraft Heinz,Grocery,20.99,3,4.0,140
+1183,The Ordinary Gentle Hydrating Serum,The Ordinary,Beauty,12.49,9,4.2,422
+1184,Tommy Hilfiger Performance Graphic Tee,Tommy Hilfiger,Fashion,39.95,10,3.6,72
+1185,adidas Core Running Jacket,adidas,Fashion,105.99,7,3.7,290
+1186,Sony Mirrorless Camera Gen 2,Sony,Electronics,957.95,0,4.2,104
+1187,The Electric Sky - Illustrated Edition,HarperCollins,Books,41.95,12,4.9,34
+1188,Apple Smartwatch Gen 3,Apple,Electronics,101.49,14,3.7,67
+1189,Neutrogena Sensitive Skin Daily Moisturizer,Neutrogena,Beauty,28.95,12,4.9,289
+1190,Kraft Heinz Low Sugar Snack Variety Pack,Kraft Heinz,Grocery,10.95,14,5.0,89
+1191,Dyson Plus Stainless Cookware Set,Dyson,Home,77.99,5,4.1,109
+1192,Calvin Klein Heritage Everyday Sneakers,Calvin Klein,Fashion,52.95,6,4.1,173
+1193,CeraVe Sensitive Skin Night Repair Cream,CeraVe,Beauty,21.95,11,3.3,125
+1194,Samsung Tablet Pro,Samsung,Electronics,143.95,3,4.1,360
+1195,Sony Smartwatch Pro,Sony,Electronics,211.99,13,3.1,69
+1196,New Balance Performance Hydration Backpack,New Balance,Sports,117.99,17,4.5,804
+1197,adidas Classic Running Jacket,adidas,Fashion,126.49,21,4.8,411
+1198,LEGO Family Board Game,LEGO,Toys,47.99,14,3.8,279
+1199,Dyson Plus Bedding Set,Dyson,Home,74.95,24,4.7,499
+1200,Neutrogena Sensitive Skin Hydrating Serum,Neutrogena,Beauty,15.49,4,4.1,83

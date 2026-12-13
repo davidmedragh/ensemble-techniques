@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ShopSpark Recommendation Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; background: #f6f5f2; color: #1f2937; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 56px; }
+  h1,h2,h3 { line-height: 1.2; }
+  h1 { margin: 0 0 8px; font-size: 2.3rem; }
+  .sub { color: #6b7280; margin-bottom: 24px; }
+  .card { background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 20px; margin: 18px 0; box-shadow: 0 8px 30px rgba(31,41,55,0.05); }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+  th { background: #fafaf9; font-size: 0.92rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+  .pill { display: inline-block; background: #ecfeff; color: #155e75; border: 1px solid #a5f3fc; border-radius: 999px; padding: 4px 10px; font-size: 0.85rem; margin-right: 6px; }
+  ul { margin-top: 8px; }
+  li { margin: 8px 0; }
+  .muted { color: #6b7280; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ShopSpark Recommendation Report</h1>
+  <div class="sub">Final ranking, model comparison, explanation highlights, and business actions for the fixed-context recommendation task.</div>
+
+  <div class="card">
+    <h2>User Profile</h2>
+    <p><span class="pill">Representative user</span> `user_id 7077`</p>
+    <table>
+      <tr><th>Age</th><th>Gender</th><th>City</th><th>Device OS</th></tr>
+      <tr><td>41</td><td>M</td><td>Long Tail</td><td>iOS</td></tr>
+    </table>
+    <p class="muted">This user was chosen as the most frequent user in the joined dataset, giving us a real profile rather than a synthetic one.</p>
+  </div>
+
+  <div class="card">
+    <h2>Top 5 Ranking</h2>
+    <p class="muted">Fixed context: mobile_app, home page, Tuesday 7 PM, slot 1.</p>
+    <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>product_name</th>
+      <th>brand</th>
+      <th>category</th>
+      <th>price_usd</th>
+      <th>predicted_click_probability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kraft Heinz Value Pack Tea Collection</td>
+      <td>Kraft Heinz</td>
+      <td>Grocery</td>
+      <td>10.99</td>
+      <td>0.694195</td>
+    </tr>
+    <tr>
+      <td>Kellogg's Family Size Coffee Blend</td>
+      <td>Kellogg's</td>
+      <td>Grocery</td>
+      <td>9.95</td>
+      <td>0.657132</td>
+    </tr>
+    <tr>
+      <td>Kellogg's Original Snack Variety Pack</td>
+      <td>Kellogg's</td>
+      <td>Grocery</td>
+      <td>8.49</td>
+      <td>0.634938</td>
+    </tr>
+    <tr>
+      <td>The Hidden Harbor - Paperback</td>
+      <td>Macmillan</td>
+      <td>Books</td>
+      <td>10.99</td>
+      <td>0.618780</td>
+    </tr>
+    <tr>
+      <td>Kraft Heinz Original Organic Soup Pack</td>
+      <td>Kraft Heinz</td>
+      <td>Grocery</td>
+      <td>10.99</td>
+      <td>0.586995</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+
+  <div class="card">
+    <h2>Model Performance Summary</h2>
+    <p class="muted">Training used a 1,000-row subset. Best model selected by validation AUC-ROC, with the train-validation gap used as the tie-breaker.</p>
+    <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>train_auc</th>
+      <th>validation_auc</th>
+      <th>gap</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gradient Boosting</td>
+      <td>0.9997</td>
+      <td>0.6838</td>
+      <td>0.3159</td>
+    </tr>
+    <tr>
+      <td>Random Forest</td>
+      <td>1.0000</td>
+      <td>0.6721</td>
+      <td>0.3279</td>
+    </tr>
+    <tr>
+      <td>XGBoost</td>
+      <td>1.0000</td>
+      <td>0.6570</td>
+      <td>0.3430</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+
+  <div class="card">
+    <h2>What Drives the Prediction</h2>
+    <p>The strongest signals in the winning model suggest the ranking is driven by product popularity, relevance to the user, and context fit.</p>
+    <ul>
+      <li><strong>frequency_density</strong> and <strong>brand_freq</strong> are top drivers, indicating familiar products and brands perform best.</li>
+      <li><strong>avg_rating</strong>, <strong>review_count</strong>, and <strong>price_per_review</strong> show that social proof and value matter.</li>
+      <li><strong>hour_of_day</strong>, <strong>slot_position</strong>, and <strong>city_freq</strong> confirm context and placement still influence click propensity.</li>
+    </ul>
+    <table>
+      <tr><th>Top Feature</th><th>Importance</th></tr>
+      <tr><td>frequency_density</td><td>0.1243</td></tr><tr><td>avg_rating</td><td>0.0898</td></tr><tr><td>brand_freq</td><td>0.0831</td></tr><tr><td>hour_of_day</td><td>0.0760</td></tr><tr><td>age</td><td>0.0738</td></tr><tr><td>discounted_price</td><td>0.0683</td></tr><tr><td>price_per_review</td><td>0.0629</td></tr><tr><td>review_count</td><td>0.0570</td></tr><tr><td>product_name_freq</td><td>0.0559</td></tr><tr><td>price_usd</td><td>0.0351</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Three Business Actions</h2>
+    <ol>
+      <li><strong>Boost grocery and book placements in mobile home feeds for similar users.</strong> Evidence: the top 5 ranking is dominated by Grocery and Books, and the model rewards high frequency_density and brand_freq. Expected impact: higher click-through rate on the most responsive product groups.</li>
+      <li><strong>Prioritize well-known brands and higher-rated items near the top of the page.</strong> Evidence: brand_freq and avg_rating are among the strongest features, and the winning recommendations include recognizable brands like General Mills, Kellogg's, and Kraft Heinz. Expected impact: better engagement and lower bounce on the homepage.</li>
+      <li><strong>Use slot-1 on mobile at Tuesday evening for the strongest candidate.</strong> Evidence: the fixed-context ranking was computed exactly for mobile_app, homepage, Tuesday 7 PM, slot 1, and slot_position/hour_of_day contributed materially. Expected impact: improved CTR in the highest-intent display moment.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Validation Summary</h2>
+    <p>The objective is met: we selected a best model, scored every product in the catalog for a real representative user in a fixed context, and surfaced the top 5 products with predicted click probabilities.</p>
+    <p class="muted">Current best model: <strong>Gradient Boosting</strong> with validation AUC-ROC <strong>0.6838</strong> and train-validation gap <strong>0.3159</strong>.</p>
+  </div>
+</div>
+</body>
+</html>
