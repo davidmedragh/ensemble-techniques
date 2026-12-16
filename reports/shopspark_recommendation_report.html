@@ -1,157 +1,51 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ShopSpark Recommendation Report</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; background: #f6f5f2; color: #1f2937; }
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 56px; }
-  h1,h2,h3 { line-height: 1.2; }
-  h1 { margin: 0 0 8px; font-size: 2.3rem; }
-  .sub { color: #6b7280; margin-bottom: 24px; }
-  .card { background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 20px; margin: 18px 0; box-shadow: 0 8px 30px rgba(31,41,55,0.05); }
-  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
-  th { background: #fafaf9; font-size: 0.92rem; }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
-  .pill { display: inline-block; background: #ecfeff; color: #155e75; border: 1px solid #a5f3fc; border-radius: 999px; padding: 4px 10px; font-size: 0.85rem; margin-right: 6px; }
-  ul { margin-top: 8px; }
-  li { margin: 8px 0; }
-  .muted { color: #6b7280; }
+:root{--ink:#17212b;--muted:#5e6b75;--accent:#087f8c;--paper:#f3f6f7;--line:#dce4e8}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:1080px;margin:auto;padding:36px 22px 60px}h1{font-size:2.25rem;line-height:1.15;margin:0}h2{font-size:1.3rem;margin:0 0 12px}.lead,.muted{color:var(--muted)}.lead{margin:8px 0 26px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 5px 18px #17212b0a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.stat{background:#f7fafb;border-radius:10px;padding:14px}.stat strong{display:block;font-size:1.2rem}.stat span{color:var(--muted);font-size:.9rem}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f7fafb;font-size:.92rem}.rank{color:var(--accent);font-weight:700}.tag{display:inline-block;background:#e6f5f5;color:#075e68;border-radius:99px;padding:3px 9px;font-size:.85rem}.note{border-left:4px solid var(--accent);padding:10px 14px;background:#f2fbfb}.actions li{margin:12px 0}.small{font-size:.9rem;color:var(--muted)}@media(max-width:650px){.wrap{padding:24px 14px}.card{padding:16px;overflow-x:auto}}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <h1>ShopSpark Recommendation Report</h1>
-  <div class="sub">Final ranking, model comparison, explanation highlights, and business actions for the fixed-context recommendation task.</div>
+<body><main class="wrap">
+<h1>ShopSpark Recommendation Report</h1>
+<p class="lead">Personalized product ranking for one representative user in a fixed mobile homepage context.</p>
 
-  <div class="card">
-    <h2>User Profile</h2>
-    <p><span class="pill">Representative user</span> `user_id 7077`</p>
-    <table>
-      <tr><th>Age</th><th>Gender</th><th>City</th><th>Device OS</th></tr>
-      <tr><td>41</td><td>M</td><td>Long Tail</td><td>iOS</td></tr>
-    </table>
-    <p class="muted">This user was chosen as the most frequent user in the joined dataset, giving us a real profile rather than a synthetic one.</p>
-  </div>
+<section class="card"><h2>Representative user</h2>
+<div class="grid">
+<div class="stat"><span>User ID</span><strong>7077</strong></div><div class="stat"><span>Age</span><strong>41</strong></div><div class="stat"><span>Gender</span><strong>M</strong></div><div class="stat"><span>City</span><strong>Long Tail</strong></div><div class="stat"><span>Device OS</span><strong>iOS</strong></div><div class="stat"><span>Loyalty tier</span><strong>Silver</strong></div>
+</div><p class="small">Selected as the most frequent user in the joined impression data; profile fields use that user’s typical observed values.</p>
+</section>
 
-  <div class="card">
-    <h2>Top 5 Ranking</h2>
-    <p class="muted">Fixed context: mobile_app, home page, Tuesday 7 PM, slot 1.</p>
-    <table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>product_name</th>
-      <th>brand</th>
-      <th>category</th>
-      <th>price_usd</th>
-      <th>predicted_click_probability</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Kraft Heinz Value Pack Tea Collection</td>
-      <td>Kraft Heinz</td>
-      <td>Grocery</td>
-      <td>10.99</td>
-      <td>0.694195</td>
-    </tr>
-    <tr>
-      <td>Kellogg's Family Size Coffee Blend</td>
-      <td>Kellogg's</td>
-      <td>Grocery</td>
-      <td>9.95</td>
-      <td>0.657132</td>
-    </tr>
-    <tr>
-      <td>Kellogg's Original Snack Variety Pack</td>
-      <td>Kellogg's</td>
-      <td>Grocery</td>
-      <td>8.49</td>
-      <td>0.634938</td>
-    </tr>
-    <tr>
-      <td>The Hidden Harbor - Paperback</td>
-      <td>Macmillan</td>
-      <td>Books</td>
-      <td>10.99</td>
-      <td>0.618780</td>
-    </tr>
-    <tr>
-      <td>Kraft Heinz Original Organic Soup Pack</td>
-      <td>Kraft Heinz</td>
-      <td>Grocery</td>
-      <td>10.99</td>
-      <td>0.586995</td>
-    </tr>
-  </tbody>
-</table>
-  </div>
+<section class="card"><h2>Top 5 products</h2><p><span class="tag">mobile_app</span> <span class="tag">homepage</span> <span class="tag">Tuesday, 7 PM</span> <span class="tag">slot 1</span></p>
+<table><thead><tr><th>Rank</th><th>Product</th><th>Brand</th><th>Category</th><th>Price</th><th>Predicted click probability</th></tr></thead><tbody>
+<tr><td class="rank">1</td><td>Samsung Bluetooth Speaker Gen 2</td><td>Samsung</td><td>Electronics</td><td>$79.95</td><td>62.00%</td></tr>
+<tr><td class="rank">2</td><td>Samsung Bluetooth Speaker SE</td><td>Samsung</td><td>Electronics</td><td>$81.49</td><td>61.88%</td></tr>
+<tr><td class="rank">3</td><td>Samsung Bluetooth Speaker Plus</td><td>Samsung</td><td>Electronics</td><td>$52.99</td><td>61.54%</td></tr>
+<tr><td class="rank">4</td><td>Apple Smartwatch SE</td><td>Apple</td><td>Electronics</td><td>$100.99</td><td>61.47%</td></tr>
+<tr><td class="rank">5</td><td>Kraft Heinz Low Sugar Snack Variety Pack</td><td>Kraft Heinz</td><td>Grocery</td><td>$10.95</td><td>61.28%</td></tr>
+</tbody></table><p class="small">Probabilities are model scores for the specified user and context, not guaranteed click rates.</p></section>
 
-  <div class="card">
-    <h2>Model Performance Summary</h2>
-    <p class="muted">Training used a 1,000-row subset. Best model selected by validation AUC-ROC, with the train-validation gap used as the tie-breaker.</p>
-    <table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>model</th>
-      <th>train_auc</th>
-      <th>validation_auc</th>
-      <th>gap</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Gradient Boosting</td>
-      <td>0.9997</td>
-      <td>0.6838</td>
-      <td>0.3159</td>
-    </tr>
-    <tr>
-      <td>Random Forest</td>
-      <td>1.0000</td>
-      <td>0.6721</td>
-      <td>0.3279</td>
-    </tr>
-    <tr>
-      <td>XGBoost</td>
-      <td>1.0000</td>
-      <td>0.6570</td>
-      <td>0.3430</td>
-    </tr>
-  </tbody>
-</table>
-  </div>
+<section class="card"><h2>Model performance</h2><p class="muted">The 1,000-row training sample and validation set were used to compare tuned configurations. Selection prioritized Validation AUC-ROC, then the smaller train–validation gap.</p>
+<table><thead><tr><th>Model</th><th>Selected configuration</th><th>Train AUC-ROC</th><th>Validation AUC-ROC</th><th>Gap</th></tr></thead><tbody>
+<tr><td><strong>Random Forest</strong></td><td>200 trees, max depth 10, leaf size 1; balanced class weights</td><td>1.0000</td><td><strong>0.6934</strong></td><td>0.3066</td></tr>
+<tr><td>XGBoost</td><td>100 trees, max depth 3, learning rate 0.10; scale_pos_weight 13.7059</td><td>0.9993</td><td>0.6632</td><td>0.3361</td></tr>
+<tr><td>Gradient Boosting</td><td>50 estimators, learning rate 0.10, subsample 1.0</td><td>1.0000</td><td>0.6420</td><td>0.3580</td></tr>
+</tbody></table>
+<div class="grid"><div class="stat"><span>Selected model</span><strong>Random Forest</strong></div><div class="stat"><span>Held-out Test AUC-ROC</span><strong>0.7272</strong></div><div class="stat"><span>Test accuracy at 0.5 threshold</span><strong>65.39%</strong></div><div class="stat"><span>Test positive-class precision / recall</span><strong>12.67% / 68.31%</strong></div></div><p class="small">The click class is imbalanced (4,648 positive and 62,852 negative test examples). At threshold 0.5, the model finds 68.31% of clicks with 12.67% precision.</p>
+</section>
 
-  <div class="card">
-    <h2>What Drives the Prediction</h2>
-    <p>The strongest signals in the winning model suggest the ranking is driven by product popularity, relevance to the user, and context fit.</p>
-    <ul>
-      <li><strong>frequency_density</strong> and <strong>brand_freq</strong> are top drivers, indicating familiar products and brands perform best.</li>
-      <li><strong>avg_rating</strong>, <strong>review_count</strong>, and <strong>price_per_review</strong> show that social proof and value matter.</li>
-      <li><strong>hour_of_day</strong>, <strong>slot_position</strong>, and <strong>city_freq</strong> confirm context and placement still influence click propensity.</li>
-    </ul>
-    <table>
-      <tr><th>Top Feature</th><th>Importance</th></tr>
-      <tr><td>frequency_density</td><td>0.1243</td></tr><tr><td>avg_rating</td><td>0.0898</td></tr><tr><td>brand_freq</td><td>0.0831</td></tr><tr><td>hour_of_day</td><td>0.0760</td></tr><tr><td>age</td><td>0.0738</td></tr><tr><td>discounted_price</td><td>0.0683</td></tr><tr><td>price_per_review</td><td>0.0629</td></tr><tr><td>review_count</td><td>0.0570</td></tr><tr><td>product_name_freq</td><td>0.0559</td></tr><tr><td>price_usd</td><td>0.0351</td></tr>
-    </table>
-  </div>
+<section class="card"><h2>What drives the prediction</h2><p>The selected Random Forest’s impurity-based feature importance ranks show which features the fitted trees used most to reduce split impurity. The leading signals are product category, brand and product frequency, and placement. These importances describe model behavior; they do not establish that changing a feature causes more clicks.</p>
+<table><thead><tr><th>Rank</th><th>Feature</th><th>Importance</th></tr></thead><tbody>
+<tr><td>1</td><td>category_Books</td><td>0.0485</td></tr><tr><td>2</td><td>brand_frequency</td><td>0.0464</td></tr><tr><td>3</td><td>slot_position</td><td>0.0435</td></tr><tr><td>4</td><td>avg_rating</td><td>0.0409</td></tr><tr><td>5</td><td>category_Toys</td><td>0.0363</td></tr><tr><td>6</td><td>product_name_frequency</td><td>0.0361</td></tr><tr><td>7</td><td>age_bucket</td><td>0.0266</td></tr><tr><td>8</td><td>frequency_density</td><td>0.0249</td></tr><tr><td>9</td><td>slot_position_zscore</td><td>0.0241</td></tr><tr><td>10</td><td>category_Electronics</td><td>0.0237</td></tr><tr><td>11</td><td>category_Fashion</td><td>0.0227</td></tr><tr><td>12</td><td>price_usd</td><td>0.0218</td></tr><tr><td>13</td><td>age</td><td>0.0207</td></tr><tr><td>14</td><td>log_price_usd</td><td>0.0186</td></tr><tr><td>15</td><td>category_Beauty</td><td>0.0177</td></tr>
+</tbody></table><p class="small">Feature importance alone does not show whether a feature raises or lowers a particular product’s score.</p></section>
 
-  <div class="card">
-    <h2>Three Business Actions</h2>
-    <ol>
-      <li><strong>Boost grocery and book placements in mobile home feeds for similar users.</strong> Evidence: the top 5 ranking is dominated by Grocery and Books, and the model rewards high frequency_density and brand_freq. Expected impact: higher click-through rate on the most responsive product groups.</li>
-      <li><strong>Prioritize well-known brands and higher-rated items near the top of the page.</strong> Evidence: brand_freq and avg_rating are among the strongest features, and the winning recommendations include recognizable brands like General Mills, Kellogg's, and Kraft Heinz. Expected impact: better engagement and lower bounce on the homepage.</li>
-      <li><strong>Use slot-1 on mobile at Tuesday evening for the strongest candidate.</strong> Evidence: the fixed-context ranking was computed exactly for mobile_app, homepage, Tuesday 7 PM, slot 1, and slot_position/hour_of_day contributed materially. Expected impact: improved CTR in the highest-intent display moment.</li>
-    </ol>
-  </div>
+<section class="card"><h2>Three business actions</h2><ol class="actions">
+<li><strong>Run a controlled personalized-ranking pilot on the mobile homepage.</strong> Evidence: the tuned Random Forest led the tested model families (Validation AUC-ROC 0.6934; Test AUC-ROC 0.7272), and the top three recommended items are products in the Electronics category. Expected impact: test whether user-specific ordering increases click-through rate versus the current ranking; quantify the lift in an A/B test before rollout.</li>
+<li><strong>Audit category coverage and reserve exploration for categories outside the top recommendations.</strong> Evidence: four of the five recommendations are Electronics, while category indicators including Books, Toys and Electronics appear among the strongest importance features. Expected impact: preserve discovery and reduce over-concentration while measuring clicks and downstream sales by category.</li>
+<li><strong>Use product and brand familiarity as ranking inputs, while monitoring new-item exposure.</strong> Evidence: `brand_frequency` (0.0464) and `product_name_frequency` (0.0361) are high-importance features. Expected impact: improve relevance for familiar products and track whether a controlled exploration share helps newer products gather enough interactions to be ranked fairly.</li>
+</ol><p class="note"><strong>Impact basis:</strong> These are testable operational hypotheses. The analysis estimates ranking probabilities and offline discrimination; it did not measure causal business lift.</p></section>
 
-  <div class="card">
-    <h2>Validation Summary</h2>
-    <p>The objective is met: we selected a best model, scored every product in the catalog for a real representative user in a fixed context, and surfaced the top 5 products with predicted click probabilities.</p>
-    <p class="muted">Current best model: <strong>Gradient Boosting</strong> with validation AUC-ROC <strong>0.6838</strong> and train-validation gap <strong>0.3159</strong>.</p>
-  </div>
-</div>
-</body>
-</html>
+<section class="card"><h2>Validation summary</h2><p><strong>Objective met.</strong> The workflow selected a model using validation results, evaluated it on the held-out test set, chose a real representative user, scored all 1,200 catalog products in the requested fixed context, and produced the top five with names, brands, categories, prices, and predicted click probabilities.</p><p class="muted">The selected Random Forest achieved Test AUC-ROC 0.7272. The score demonstrates ranking discrimination on this split; business impact still requires a live controlled experiment.</p></section>
+</main></body></html>
